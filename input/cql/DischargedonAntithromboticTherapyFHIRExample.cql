@@ -1,20 +1,30 @@
+/*
+EXAMPLE ONLY: This library is an example for illustrating content IG development. It is not intended
+for use as production logic.
+
+For guidance on writing quality improvement logic with CQL, refer to the Using CQL With FHIR IG
+(https://hl7.org/fhir/uv/cql/), and for quality measures specifically, the CMS Quality Measure
+Development IG (https://build.fhir.org/ig/cqframework/cms-qmd/).
+*/
 library DischargedonAntithromboticTherapyFHIRExample version '0.5.7-cibuild'
 
 /* based upon FHIR library DischargedonAntithromboticTherapyFHIR4 version '0.4.000' */
 /* 2023 AU */
+/* Refactored from QICore to base FHIR, 2026-12-01 */
 
-using QICore version '4.1.1'
+using FHIR version '4.0.1'
 
-include FHIRHelpers version '4.0.1' called FHIRHelpers
-include CQMCommonExample called CQMCommon
-include QICoreCommonExample called QICoreCommon
+include hl7.fhir.uv.cql.FHIRHelpers version '4.0.1' called FHIRHelpers
+include hl7.fhir.uv.cql.FHIRCommon version '2.0.0' called FHIRCommon
+
+include CQMElementsExample called CQMElements
 include SupplementalDataElementsExample called SDE
 include TJCOverallExample called TJC
 
-valueset "Antithrombotic Therapy for Ischemic Stroke": 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1110.62'
-valueset "Medical Reason For Not Providing Treatment": 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.473'
-valueset "Patient Refusal": 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.93'
-valueset "Pharmacological Contraindications For Antithrombotic Therapy": 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1110.52'
+valueset "Antithrombotic Therapy for Ischemic Stroke": 'http://somewhere.org/fhir/uv/mycontentig/ValueSet/antithrombotic-therapy-for-ischemic-stroke'
+valueset "Medical Reason For Not Providing Treatment": 'http://somewhere.org/fhir/uv/mycontentig/ValueSet/medical-reason-for-not-providing-treatment'
+valueset "Patient Refusal": 'http://somewhere.org/fhir/uv/mycontentig/ValueSet/patient-refusal'
+valueset "Pharmacological Contraindications For Antithrombotic Therapy": 'http://somewhere.org/fhir/uv/mycontentig/ValueSet/pharmacological-contraindications-for-antithrombotic-therapy'
 
 parameter "Measurement Period" Interval<DateTime>
   default Interval[@2024-01-01T00:00:00.0, @2025-01-01T00:00:00.0)
@@ -32,19 +42,19 @@ define "Denominator Exclusions":
     union "Encounter with Comfort Measures during Hospitalization for Patients with Documented Ischemic Stroke"
 
 define "Encounter with Comfort Measures during Hospitalization for Patients with Documented Ischemic Stroke":
-  "Denominator" Encounter
+  "Denominator" IschemicStrokeEncounter
     with TJC."Intervention Comfort Measures" ComfortMeasure
-      such that Coalesce(start of ComfortMeasure.performed.toInterval(), ComfortMeasure.authoredOn) during Encounter.hospitalizationWithObservation ( )
+      such that ComfortMeasure.relevantDate during IschemicStrokeEncounter.hospitalization()
 
 define "Numerator":
   TJC."Ischemic Stroke Encounter" IschemicStrokeEncounter
-    with ["MedicationRequest": "Antithrombotic Therapy for Ischemic Stroke"] DischargeAntithrombotic
+    with "Antithrombotic Therapy at Discharge" DischargeAntithrombotic
       such that DischargeAntithrombotic.authoredOn during IschemicStrokeEncounter.period
 
 define "Antithrombotic Therapy at Discharge":
-  ["MedicationRequest": "Antithrombotic Therapy for Ischemic Stroke"] Antithrombotic
-    where ( Antithrombotic.isCommunity ( )
-        or Antithrombotic.isDischarge ( )
+  [FHIR.MedicationRequest: "Antithrombotic Therapy for Ischemic Stroke"] Antithrombotic
+    where ( Antithrombotic.isCommunity()
+        or Antithrombotic.isDischarge()
     )
       and Antithrombotic.status in { 'active', 'completed' }
       and Antithrombotic.intent in { 'order', 'original-order', 'reflex-order', 'filler-order', 'instance-order' }
@@ -59,13 +69,18 @@ define "Encounter with Documented Reason for No Antithrombotic At Discharge":
     with "Reason for Not Giving Antithrombotic at Discharge" NoDischargeAntithrombotic
       such that NoDischargeAntithrombotic.authoredOn during IschemicStrokeEncounter.period
 
+/*
+@comment: The exception requires a documented reason, so this uses a MedicationRequest documented as not
+to be performed (doNotPerform = true) with a reason, rather than absence of evidence.
+*/
 define "Reason for Not Giving Antithrombotic at Discharge":
-  ["MedicationNotRequested": "Antithrombotic Therapy for Ischemic Stroke"] NoAntithromboticDischarge
-    where ( NoAntithromboticDischarge.reasonCode in "Medical Reason For Not Providing Treatment"
-        or NoAntithromboticDischarge.reasonCode in "Patient Refusal"
-    )
-      and ( NoAntithromboticDischarge.isCommunity ( )
-          or NoAntithromboticDischarge.isDischarge ( )
+  [FHIR.MedicationRequest: "Antithrombotic Therapy for Ischemic Stroke"] NoAntithromboticDischarge
+    where NoAntithromboticDischarge.doNotPerform is true
+      and ( NoAntithromboticDischarge.reasonCode in "Medical Reason For Not Providing Treatment"
+          or NoAntithromboticDischarge.reasonCode in "Patient Refusal"
+      )
+      and ( NoAntithromboticDischarge.isCommunity()
+          or NoAntithromboticDischarge.isDischarge()
       )
       and NoAntithromboticDischarge.intent in { 'order', 'original-order', 'reflex-order', 'filler-order', 'instance-order' }
 
@@ -75,22 +90,16 @@ define "Encounter with Pharmacological Contraindications for Antithrombotic Ther
       such that DischargePharmacological.authoredOn during IschemicStrokeEncounter.period
 
 define "Pharmacological Contraindications for Antithrombotic Therapy at Discharge":
-  ["MedicationRequest": "Pharmacological Contraindications For Antithrombotic Therapy"] Pharmacological
-    where ( Pharmacological.isCommunity ( )
-        or Pharmacological.isDischarge ( )
+  [FHIR.MedicationRequest: "Pharmacological Contraindications For Antithrombotic Therapy"] Pharmacological
+    where ( Pharmacological.isCommunity()
+        or Pharmacological.isDischarge()
     )
       and Pharmacological.status in { 'active', 'completed' }
       and Pharmacological.intent in { 'order', 'original-order', 'reflex-order', 'filler-order', 'instance-order' }
       and Pharmacological.doNotPerform is not true
 
-define "SDE Ethnicity":
-  SDE."SDE Ethnicity"
-
 define "SDE Payer":
   SDE."SDE Payer"
-
-define "SDE Race":
-  SDE."SDE Race"
 
 define "SDE Sex":
   SDE."SDE Sex"

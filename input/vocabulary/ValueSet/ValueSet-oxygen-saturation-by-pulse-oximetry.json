@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "oxygen-saturation-by-pulse-oximetry",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/oxygen-saturation-by-pulse-oximetry",
+  "version": "0.5.7-cibuild",
+  "name": "OxygenSaturationbyPulseOximetry",
+  "title": "Oxygen Saturation by Pulse Oximetry",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of oxygen saturation observations by pulse oximetry, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "concept": [
+          {
+            "code": "59408-5",
+            "display": "Oxygen saturation in Arterial blood by Pulse oximetry"
+          }
+        ]
+      }
+    ]
+  }
+}

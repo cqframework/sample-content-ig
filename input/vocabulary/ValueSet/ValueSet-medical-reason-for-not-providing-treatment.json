@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "medical-reason-for-not-providing-treatment",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/medical-reason-for-not-providing-treatment",
+  "version": "0.5.7-cibuild",
+  "name": "MedicalReasonForNotProvidingTreatment",
+  "title": "Medical Reason For Not Providing Treatment",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of medical reasons for not providing a treatment, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "183932001",
+            "display": "Procedure contraindicated"
+          }
+        ]
+      }
+    ]
+  }
+}

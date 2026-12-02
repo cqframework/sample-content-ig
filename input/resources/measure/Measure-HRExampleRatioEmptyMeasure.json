@@ -2,231 +2,182 @@
   "resourceType": "Measure",
   "id": "HRExampleRatioEmptyMeasure",
   "meta": {
-    "profile": [ "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablemeasure", "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/computable-measure-cqfm", "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/publishable-measure-cqfm", "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/executable-measure-cqfm", "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cql-measure-cqfm", "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/elm-measure-cqfm", "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/ratio-measure-cqfm" ]
+    "profile": [
+      "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablemeasure",
+      "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-computablemeasure",
+      "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-executablemeasure",
+      "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-cqlmeasure",
+      "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-elmmeasure",
+      "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-ratiomeasure"
+    ]
   },
-  "contained": [ {
-    "resourceType": "Library",
-    "id": "effective-data-requirements",
-    "extension": [ {
-      "url": "http://hl7.org/fhir/StructureDefinition/cqf-logicDefinition",
-      "extension": [ {
-        "url": "libraryName",
-        "valueString": "HRExampleRatioEmptyMeasureCQLLibrary"
-      }, {
-        "url": "name",
-        "valueString": "Initial Population"
-      }, {
-        "url": "statement",
-        "valueString": "define \"Initial Population\":\n  AgeInYearsAt(date from \n    end of \"Measurement Period\"\n  ) in Interval[18, 75]"
-      }, {
-        "url": "displaySequence",
-        "valueInteger": 0
-      } ]
-    }, {
-      "url": "http://hl7.org/fhir/StructureDefinition/cqf-logicDefinition",
-      "extension": [ {
-        "url": "libraryName",
-        "valueString": "HRExampleRatioEmptyMeasureCQLLibrary"
-      }, {
-        "url": "name",
-        "valueString": "Numerator"
-      }, {
-        "url": "statement",
-        "valueString": "define \"Numerator\":\n  \"Initial Population\""
-      }, {
-        "url": "displaySequence",
-        "valueInteger": 1
-      } ]
-    }, {
-      "url": "http://hl7.org/fhir/StructureDefinition/cqf-logicDefinition",
-      "extension": [ {
-        "url": "libraryName",
-        "valueString": "HRExampleRatioEmptyMeasureCQLLibrary"
-      }, {
-        "url": "name",
-        "valueString": "Denominator"
-      }, {
-        "url": "statement",
-        "valueString": "define \"Denominator\":\n  \"Initial Population\""
-      }, {
-        "url": "displaySequence",
-        "valueInteger": 2
-      } ]
-    }, {
-      "url": "http://hl7.org/fhir/StructureDefinition/cqf-logicDefinition",
-      "extension": [ {
-        "url": "libraryName",
-        "valueString": "HRExampleRatioEmptyMeasureCQLLibrary"
-      }, {
-        "url": "name",
-        "valueString": "Initial Population2"
-      }, {
-        "url": "statement",
-        "valueString": "define \"Initial Population2\":\n  AgeInYearsAt(date from \n    end of \"Measurement Period\"\n  ) in Interval[19, 76]"
-      }, {
-        "url": "displaySequence",
-        "valueInteger": 3
-      } ]
-    } ],
-    "name": "EffectiveDataRequirements",
-    "status": "active",
-    "type": {
-      "coding": [ {
-        "system": "http://terminology.hl7.org/CodeSystem/library-type",
-        "code": "module-definition"
-      } ]
-    },
-    "parameter": [ {
-      "name": "Measurement Period",
-      "use": "in",
-      "min": 0,
-      "max": "1",
-      "type": "Period"
-    }, {
-      "name": "Numerator",
-      "use": "out",
-      "min": 0,
-      "max": "1",
-      "type": "boolean"
-    }, {
-      "name": "Denominator",
-      "use": "out",
-      "min": 0,
-      "max": "1",
-      "type": "boolean"
-    }, {
-      "name": "Initial Population",
-      "use": "out",
-      "min": 0,
-      "max": "1",
-      "type": "boolean"
-    }, {
-      "name": "Initial Population2",
-      "use": "out",
-      "min": 0,
-      "max": "1",
-      "type": "boolean"
-    } ],
-    "dataRequirement": [ {
-      "type": "Patient",
-      "profile": [ "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-patient" ]
-    } ]
-  } ],
-  "extension": [ {
-    "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-renderMissingElements",
-    "valueBoolean": true
-  }, {
-    "url": "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-effectiveDataRequirements",
-    "valueCanonical": "#effective-data-requirements"
-  }, {
-    "url": "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-softwaresystem",
-    "valueReference": {
-      "reference": "Device/cqf-tooling"
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-renderMissingElements",
+      "valueBoolean": true
     }
-  } ],
+  ],
   "url": "http://somewhere.org/fhir/uv/mycontentig/Measure/HRExampleRatioEmptyMeasure",
   "name": "HRExampleRatioEmptyMeasure",
   "title": "HR Example Ratio Empty (Measure Name in Details Tab of MADiE UI)",
   "status": "draft",
   "experimental": true,
-  "date": "2026-05-11T04:25:47+00:00",
+  "date": "2026-12-01",
+  "description": "Example ratio measure with most optional details left empty, illustrating how a measure with missing details is rendered.",
   "publisher": "ICF",
-  "contact": [ {
-    "telecom": [ {
-      "system": "url",
-      "value": "https://www.icf.com/"
-    } ]
-  } ],
-  "library": [ "http://somewhere.org/fhir/uv/mycontentig/Library/HRExampleRatioEmptyMeasureCQLLibrary" ],
-  "group": [ {
-    "id": "Group_1",
-    "extension": [ {
-      "url": "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-scoring",
-      "valueCodeableConcept": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/measure-scoring",
-          "code": "ratio",
-          "display": "Ratio"
-        } ]
-      }
-    }, {
-      "url": "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-populationBasis",
-      "valueCode": "boolean"
-    }, {
-      "url": "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-improvementNotation",
-      "valueCodeableConcept": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/measure-improvement-notation",
-          "code": "increase",
-          "display": "Increased score indicates improvement"
-        } ]
-      }
-    } ],
-    "description": "**Population Criteria 1 Description on Population Criteria Tab of MADiE UI**\n\n* Free text.\n\n* Character limit not determined.\n\n**QDM Equivalent: N/A**\n\n**Populates Summary Field in FHIR human readable**\n\n|                                                                        Additional MADiE Page Notes:                                                                         |\n|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| * Measure type selectable from drop down, multi select; for this example selected all options.                                                                              |\n| * Population Basis selectable from drop down, single select; for this example, boolean is only one that didn't generate an error.                                           |\n| * Scoring selectable from dropdown, single select (Cohort, Continuous Variable, Proportion and Ratio). *Note to self, changing scoring deletes all population information.* |\n| * Aggregate Function selectable from dropdown.                                                                                                                              |\n| * Scoring Unit free text entry.                                                                                                                                             |\n| * Scoring Precision selectable integers.                                                                                                                                    |",
-    "population": [ {
-      "id": "InitialPopulation_1_1",
-      "code": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/measure-population",
-          "code": "initial-population",
-          "display": "Initial Population"
-        } ]
-      },
-      "description": "**Initial Population Description Field in Population Criteria Tab of MADiE UI**\n\n* Free text.\n\n* Character limit not determined.\n\n* Initial Population required field selected by dropdown (Defines from CQL Editor Tab).\n\n**QDM Equivalent: Initial Population**",
-      "criteria": {
-        "language": "text/cql-identifier",
-        "expression": "Initial Population"
-      }
-    }, {
-      "id": "InitialPopulation_1_2",
-      "code": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/measure-population",
-          "code": "initial-population",
-          "display": "Initial Population"
-        } ]
-      },
-      "description": "**Initial Population 2 Description Field in Population Criteria Tab of MADiE UI**\n\n* Free text.\n\n* Character limit not determined.\n\n* Initial Population required field selected by dropdown (Defines from CQL Editor Tab).\n\n**QDM Equivalent: Initial Population**",
-      "criteria": {
-        "language": "text/cql-identifier",
-        "expression": "Initial Population2"
-      }
-    }, {
-      "id": "Denominator_1",
-      "extension": [ {
-        "url": "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-criteriaReference",
-        "valueString": "InitialPopulation_1_1"
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/measure-population",
-          "code": "denominator",
-          "display": "Denominator"
-        } ]
-      },
-      "description": "**Denominator Description Field in Population Criteria Tab of MADiE UI**\n\n* Free text.\n\n* Character limit not determined.\n\n* Denominator required field selected by dropdown (Defines from CQL Editor Tab).\n\n**QDM Equivalent: Denominator**",
-      "criteria": {
-        "language": "text/cql-identifier",
-        "expression": "Denominator"
-      }
-    }, {
-      "id": "Numerator_1",
-      "extension": [ {
-        "url": "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-criteriaReference",
-        "valueString": "InitialPopulation_1_2"
-      } ],
-      "code": {
-        "coding": [ {
-          "system": "http://terminology.hl7.org/CodeSystem/measure-population",
-          "code": "numerator",
-          "display": "Numerator"
-        } ]
-      },
-      "description": "**Numerator Description Field in Population Criteria Tab of MADiE UI**\n\n* Free text.\n\n* Character limit not determined.\n\n* Numerator required field selected by dropdown (Defines from CQL Editor Tab).\n\n**QDM Equivalent: Numerator**",
-      "criteria": {
-        "language": "text/cql-identifier",
-        "expression": "Numerator"
-      }
-    } ]
-  } ]
+  "contact": [
+    {
+      "telecom": [
+        {
+          "system": "url",
+          "value": "https://www.icf.com/"
+        }
+      ]
+    }
+  ],
+  "library": [
+    "http://somewhere.org/fhir/uv/mycontentig/Library/HRExampleRatioEmptyMeasureCQLLibrary"
+  ],
+  "group": [
+    {
+      "id": "Group_1",
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-scoring",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/measure-scoring",
+                "code": "ratio",
+                "display": "Ratio"
+              }
+            ]
+          }
+        },
+        {
+          "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-populationBasis",
+          "valueCode": "boolean"
+        },
+        {
+          "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-improvementNotation",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/measure-improvement-notation",
+                "code": "increase",
+                "display": "Increased score indicates improvement"
+              }
+            ]
+          }
+        },
+        {
+          "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Measure.group.linkId",
+          "valueString": "Group_1"
+        }
+      ],
+      "description": "**Population Criteria 1 Description on Population Criteria Tab of MADiE UI**\n\n* Free text.\n\n* Character limit not determined.\n\n**QDM Equivalent: N/A**\n\n**Populates Summary Field in FHIR human readable**\n\n|                                                                        Additional MADiE Page Notes:                                                                         |\n|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| * Measure type selectable from drop down, multi select; for this example selected all options.                                                                              |\n| * Population Basis selectable from drop down, single select; for this example, boolean is only one that didn't generate an error.                                           |\n| * Scoring selectable from dropdown, single select (Cohort, Continuous Variable, Proportion and Ratio). *Note to self, changing scoring deletes all population information.* |\n| * Aggregate Function selectable from dropdown.                                                                                                                              |\n| * Scoring Unit free text entry.                                                                                                                                             |\n| * Scoring Precision selectable integers.                                                                                                                                    |",
+      "population": [
+        {
+          "id": "InitialPopulation_1_1",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Measure.group.population.linkId",
+              "valueString": "InitialPopulation_1_1"
+            }
+          ],
+          "code": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+                "code": "initial-population",
+                "display": "Initial Population"
+              }
+            ]
+          },
+          "description": "**Initial Population Description Field in Population Criteria Tab of MADiE UI**\n\n* Free text.\n\n* Character limit not determined.\n\n* Initial Population required field selected by dropdown (Defines from CQL Editor Tab).\n\n**QDM Equivalent: Initial Population**",
+          "criteria": {
+            "language": "text/cql-identifier",
+            "expression": "Initial Population"
+          }
+        },
+        {
+          "id": "InitialPopulation_1_2",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Measure.group.population.linkId",
+              "valueString": "InitialPopulation_1_2"
+            }
+          ],
+          "code": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+                "code": "initial-population",
+                "display": "Initial Population"
+              }
+            ]
+          },
+          "description": "**Initial Population 2 Description Field in Population Criteria Tab of MADiE UI**\n\n* Free text.\n\n* Character limit not determined.\n\n* Initial Population required field selected by dropdown (Defines from CQL Editor Tab).\n\n**QDM Equivalent: Initial Population**",
+          "criteria": {
+            "language": "text/cql-identifier",
+            "expression": "Initial Population2"
+          }
+        },
+        {
+          "id": "Denominator_1",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/cqf-criteriaReference",
+              "valueString": "InitialPopulation_1_1"
+            },
+            {
+              "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Measure.group.population.linkId",
+              "valueString": "Denominator_1"
+            }
+          ],
+          "code": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+                "code": "denominator",
+                "display": "Denominator"
+              }
+            ]
+          },
+          "description": "**Denominator Description Field in Population Criteria Tab of MADiE UI**\n\n* Free text.\n\n* Character limit not determined.\n\n* Denominator required field selected by dropdown (Defines from CQL Editor Tab).\n\n**QDM Equivalent: Denominator**",
+          "criteria": {
+            "language": "text/cql-identifier",
+            "expression": "Denominator"
+          }
+        },
+        {
+          "id": "Numerator_1",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/cqf-criteriaReference",
+              "valueString": "InitialPopulation_1_2"
+            },
+            {
+              "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Measure.group.population.linkId",
+              "valueString": "Numerator_1"
+            }
+          ],
+          "code": {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/measure-population",
+                "code": "numerator",
+                "display": "Numerator"
+              }
+            ]
+          },
+          "description": "**Numerator Description Field in Population Criteria Tab of MADiE UI**\n\n* Free text.\n\n* Character limit not determined.\n\n* Numerator required field selected by dropdown (Defines from CQL Editor Tab).\n\n**QDM Equivalent: Numerator**",
+          "criteria": {
+            "language": "text/cql-identifier",
+            "expression": "Numerator"
+          }
+        }
+      ]
+    }
+  ]
 }

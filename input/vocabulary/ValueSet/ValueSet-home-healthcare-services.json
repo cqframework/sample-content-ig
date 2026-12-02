@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "home-healthcare-services",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/home-healthcare-services",
+  "version": "0.5.7-cibuild",
+  "name": "HomeHealthcareServices",
+  "title": "Home Healthcare Services",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of home healthcare encounters, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "439708006",
+            "display": "Home visit"
+          }
+        ]
+      }
+    ]
+  }
+}

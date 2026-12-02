@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "preventive-care-services-established-office-visit-18-and-up",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/preventive-care-services-established-office-visit-18-and-up",
+  "version": "0.5.7-cibuild",
+  "name": "PreventiveCareServicesEstablishedOfficeVisit18andUp",
+  "title": "Preventive Care Services Established Office Visit, 18 and Up",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of established-patient preventive care encounters for patients aged 18 and over, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "185349003",
+            "display": "Encounter for check up"
+          }
+        ]
+      }
+    ]
+  }
+}

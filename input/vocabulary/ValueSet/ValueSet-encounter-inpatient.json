@@ -1,0 +1,29 @@
+{
+  "resourceType": "ValueSet",
+  "id": "encounter-inpatient",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/encounter-inpatient",
+  "version": "0.5.7-cibuild",
+  "name": "EncounterInpatient",
+  "title": "Encounter Inpatient",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of inpatient encounters, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "32485007",
+            "display": "Hospital admission"
+          },
+          {
+            "code": "183452005",
+            "display": "Emergency hospital admission"
+          }
+        ]
+      }
+    ]
+  }
+}

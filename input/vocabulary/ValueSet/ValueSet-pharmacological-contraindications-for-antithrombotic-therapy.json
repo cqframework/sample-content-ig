@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pharmacological-contraindications-for-antithrombotic-therapy",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/pharmacological-contraindications-for-antithrombotic-therapy",
+  "version": "0.5.7-cibuild",
+  "name": "PharmacologicalContraindicationsForAntithromboticTherapy",
+  "title": "Pharmacological Contraindications For Antithrombotic Therapy",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of medications that are a pharmacological contraindication for antithrombotic therapy, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "48603004",
+            "display": "Warfarin-containing product"
+          }
+        ]
+      }
+    ]
+  }
+}

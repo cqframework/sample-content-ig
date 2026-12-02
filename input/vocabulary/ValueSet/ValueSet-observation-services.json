@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "observation-services",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/observation-services",
+  "version": "0.5.7-cibuild",
+  "name": "ObservationServices",
+  "title": "Observation Services",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of observation encounters, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "76464004",
+            "display": "Hospital admission, for observation"
+          }
+        ]
+      }
+    ]
+  }
+}

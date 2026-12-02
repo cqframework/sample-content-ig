@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "ischemic-stroke",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/ischemic-stroke",
+  "version": "0.5.7-cibuild",
+  "name": "IschemicStroke",
+  "title": "Ischemic Stroke",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of ischemic stroke diagnoses, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "422504002",
+            "display": "Ischemic stroke"
+          }
+        ]
+      }
+    ]
+  }
+}

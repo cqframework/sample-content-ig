@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "preventive-care-services-initial-office-visit-0-to-17",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/preventive-care-services-initial-office-visit-0-to-17",
+  "version": "0.5.7-cibuild",
+  "name": "PreventiveCareServicesInitialOfficeVisit0to17",
+  "title": "Preventive Care Services, Initial Office Visit, 0 to 17",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of initial preventive care encounters for patients aged 0 to 17, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "410620009",
+            "display": "Well child visit"
+          }
+        ]
+      }
+    ]
+  }
+}

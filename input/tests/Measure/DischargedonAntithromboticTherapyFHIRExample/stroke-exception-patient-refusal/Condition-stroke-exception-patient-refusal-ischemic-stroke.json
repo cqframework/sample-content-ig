@@ -1,0 +1,46 @@
+{
+  "resourceType": "Condition",
+  "id": "stroke-exception-patient-refusal-ischemic-stroke",
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+        "code": "active"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+        "code": "confirmed"
+      }
+    ]
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+          "code": "encounter-diagnosis"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "422504002",
+        "display": "Ischemic stroke"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/stroke-exception-patient-refusal"
+  },
+  "encounter": {
+    "reference": "Encounter/stroke-exception-patient-refusal-inpatient"
+  },
+  "onsetDateTime": "2024-05-01T07:30:00Z"
+}

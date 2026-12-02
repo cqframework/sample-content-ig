@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "patient-expired",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/patient-expired",
+  "version": "0.5.7-cibuild",
+  "name": "PatientExpired",
+  "title": "Patient Expired",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of discharge dispositions of the patient having expired, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/discharge-disposition",
+        "concept": [
+          {
+            "code": "exp",
+            "display": "Expired"
+          }
+        ]
+      }
+    ]
+  }
+}

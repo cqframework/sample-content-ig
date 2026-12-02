@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "hiv-viral-load",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/hiv-viral-load",
+  "version": "0.5.7-cibuild",
+  "name": "HIVViralLoad",
+  "title": "HIV Viral Load",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of HIV viral load laboratory tests, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "concept": [
+          {
+            "code": "20447-9",
+            "display": "HIV 1 RNA [#/volume] (viral load) in Serum or Plasma by NAA with probe detection"
+          }
+        ]
+      }
+    ]
+  }
+}

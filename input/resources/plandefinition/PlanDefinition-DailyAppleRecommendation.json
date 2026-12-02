@@ -1,42 +1,29 @@
 {
   "resourceType": "PlanDefinition",
   "id": "DailyAppleRecommendation",
-  "contained": [ {
-    "resourceType": "Library",
-    "id": "effective-data-requirements",
-    "name": "EffectiveDataRequirements",
-    "status": "active",
-    "type": {
-      "coding": [ {
-        "system": "http://terminology.hl7.org/CodeSystem/library-type",
-        "code": "module-definition"
-      } ]
-    },
-    "relatedArtifact": [ {
-      "type": "depends-on",
-      "display": "FHIR model information",
-      "resource": "http://fhir.org/guides/cqf/common/Library/FHIR-ModelInfo|4.0.1"
-    } ]
-  } ],
-  "extension": [ {
-    "id": "effective-data-requirements",
-    "url": "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-effectiveDataRequirements",
-    "valueCanonical": "#effective-data-requirements"
-  } ],
   "url": "http://somewhere.org/fhir/uv/mycontentig/PlanDefinition/DailyAppleRecommendation",
   "name": "DailyAppleRecommendation",
   "title": "Daily Apple Recommendation",
-  "date": "2026-05-10T22:25:47-06:00",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
   "description": "An apple a day keeps the doctor away",
-  "library": [ "http://somewhere.org/fhir/uv/mycontentig/Library/DailyAppleLogic" ],
-  "action": [ {
-    "textEquivalent": "An apple a day keeps the doctor away",
-    "condition": [ {
-      "kind": "applicability",
-      "expression": {
-        "expression": "No Daily Apple Order"
-      }
-    } ],
-    "definitionCanonical": "http://somewhere.org/fhir/uv/mycontentig/ActivityDefinition/DailyAppleActivity"
-  } ]
+  "library": [
+    "http://somewhere.org/fhir/uv/mycontentig/Library/DailyAppleLogic"
+  ],
+  "action": [
+    {
+      "textEquivalent": "An apple a day keeps the doctor away",
+      "condition": [
+        {
+          "kind": "applicability",
+          "expression": {
+            "language": "text/cql-identifier",
+            "expression": "No Daily Apple Order"
+          }
+        }
+      ],
+      "definitionCanonical": "http://somewhere.org/fhir/uv/mycontentig/ActivityDefinition/DailyAppleActivity"
+    }
+  ]
 }

@@ -17,6 +17,11 @@
     }
   ],
   "url": "http://somewhere.org/fhir/uv/mycontentig/Questionnaire/phq-9-questionnaire",
+  "title": "Patient Health Questionnaire (PHQ-9)",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "The Patient Health Questionnaire (PHQ-9) depression screening instrument, used by the example PHQ-9 scoring logic and questionnaire measure.",
   "identifier": [
     {
       "use": "official",
@@ -24,8 +29,6 @@
     }
   ],
   "version": "1.0.0",
-  "title": "Patient Health Questionnaire (PHQ-9)",
-  "status": "draft",
   "subjectType": [
     "Patient"
   ],

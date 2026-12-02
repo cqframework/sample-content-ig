@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "systolic-blood-pressure",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/systolic-blood-pressure",
+  "version": "0.5.7-cibuild",
+  "name": "SystolicBloodPressure",
+  "title": "Systolic Blood Pressure",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of systolic blood pressure observations, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "concept": [
+          {
+            "code": "8480-6",
+            "display": "Systolic blood pressure"
+          }
+        ]
+      }
+    ]
+  }
+}

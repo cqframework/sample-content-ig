@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "heart-rate",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/heart-rate",
+  "version": "0.5.7-cibuild",
+  "name": "HeartRate",
+  "title": "Heart Rate",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of heart rate observations, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "concept": [
+          {
+            "code": "8867-4",
+            "display": "Heart rate"
+          }
+        ]
+      }
+    ]
+  }
+}

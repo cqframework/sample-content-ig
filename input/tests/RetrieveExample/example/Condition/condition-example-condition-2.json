@@ -16,9 +16,9 @@
   "code": {
     "coding": [
       {
-        "system": "http://hl7.org/fhir/sid/icd-9-cm",
-        "code": "162.5",
-        "display": "Malignant neoplasm of lower lobe, bronchus or lung"
+        "system": "http://snomed.info/sct",
+        "code": "93880001",
+        "display": "Primary malignant neoplasm of lung"
       }
     ]
   },

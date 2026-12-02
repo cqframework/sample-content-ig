@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "antithrombotic-therapy-for-ischemic-stroke",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/antithrombotic-therapy-for-ischemic-stroke",
+  "version": "0.5.7-cibuild",
+  "name": "AntithromboticTherapyforIschemicStroke",
+  "title": "Antithrombotic Therapy for Ischemic Stroke",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of antithrombotic medications for ischemic stroke, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "7947003",
+            "display": "Aspirin-containing product"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "enabledPlugins": {
+    "cql@cqf-skills": true,
+    "fhir@cqf-skills": true,
+    "clinical-reasoning@cqf-skills": true,
+    "fhir-ig@cqf-skills": true,
+    "cql-mcp@cqf-skills": true
+  },
+  "extraKnownMarketplaces": {
+    "cqf-skills": {
+      "source": {
+        "source": "github",
+        "repo": "cqframework/cqf-skills"
+      },
+      "autoUpdate": true
+    }
+  }
+}

@@ -26,3 +26,8 @@ Thumbs.db
 # backup files #
 ################
 *.bak
+
+# IG Publisher scripts are kept locally, not committed #
+#########################################################
+/_*.bat
+/_*.sh

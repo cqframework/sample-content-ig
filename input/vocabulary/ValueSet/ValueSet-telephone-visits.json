@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "telephone-visits",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/telephone-visits",
+  "version": "0.5.7-cibuild",
+  "name": "TelephoneVisits",
+  "title": "Telephone Visits",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of telephone encounters, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "185317003",
+            "display": "Telephone encounter"
+          }
+        ]
+      }
+    ]
+  }
+}

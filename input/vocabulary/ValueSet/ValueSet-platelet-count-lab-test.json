@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "platelet-count-lab-test",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/platelet-count-lab-test",
+  "version": "0.5.7-cibuild",
+  "name": "PlateletCountLabTest",
+  "title": "Platelet Count Lab Test",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of platelet count laboratory tests, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "concept": [
+          {
+            "code": "777-3",
+            "display": "Platelets [#/volume] in Blood by Automated count"
+          }
+        ]
+      }
+    ]
+  }
+}
