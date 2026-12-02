@@ -1,0 +1,25 @@
+{
+  "resourceType": "Library",
+  "id": "CQMConceptsExample",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/Library/CQMConceptsExample",
+  "version": "0.5.7-cibuild",
+  "name": "CQMConceptsExample",
+  "title": "CQM Concepts Example",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Terminology and accessor functions, such as condition prevalence periods, shared by the example quality measures (the Concepts layer of the example measure logic).\n\nThis library is an example for illustrating content IG development. It is not intended for use as production logic. For guidance on writing quality improvement logic with CQL, refer to the [Using CQL With FHIR IG](https://hl7.org/fhir/uv/cql/), and for quality measures specifically, the [CMS Quality Measure Development IG](https://build.fhir.org/ig/cqframework/cms-qmd/).",
+  "type": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/library-type",
+        "code": "logic-library"
+      }
+    ]
+  },
+  "content": [
+    {
+      "id": "ig-loader-CQMConceptsExample.cql"
+    }
+  ]
+}

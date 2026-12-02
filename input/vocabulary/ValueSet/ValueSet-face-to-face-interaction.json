@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "face-to-face-interaction",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/face-to-face-interaction",
+  "version": "0.5.7-cibuild",
+  "name": "FacetoFaceInteraction",
+  "title": "Face-to-Face Interaction",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of face-to-face encounters, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "390906007",
+            "display": "Follow-up encounter"
+          }
+        ]
+      }
+    ]
+  }
+}

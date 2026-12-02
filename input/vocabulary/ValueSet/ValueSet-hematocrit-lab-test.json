@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "hematocrit-lab-test",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/hematocrit-lab-test",
+  "version": "0.5.7-cibuild",
+  "name": "HematocritLabTest",
+  "title": "Hematocrit Lab Test",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of hematocrit laboratory tests, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "concept": [
+          {
+            "code": "4544-3",
+            "display": "Hematocrit [Volume Fraction] of Blood by Automated count"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "discharge-to-acute-care-facility",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/discharge-to-acute-care-facility",
+  "version": "0.5.7-cibuild",
+  "name": "DischargeToAcuteCareFacility",
+  "title": "Discharge To Acute Care Facility",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of discharge dispositions to an acute care facility, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/discharge-disposition",
+        "concept": [
+          {
+            "code": "other-hcf",
+            "display": "Other healthcare facility"
+          }
+        ]
+      }
+    ]
+  }
+}

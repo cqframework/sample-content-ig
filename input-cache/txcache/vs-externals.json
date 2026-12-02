@@ -1,8 +1,225 @@
 {
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.666.5.2363" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-6c059957-ffcf-432b-aaa5-63e095c3daf7.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.560.100.4" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-e85e8f05-3e69-41ea-8d83-69e8f3176851.json"
+  },
+  "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-procedure" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.3591" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-180a3643-1812-49d0-aff7-aafeb81931ce.json"
+  },
+  "http://snomed.info/sct|http://snomed.info/sct/900000000000207008" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.526.3.1240" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-963b3c7b-ef62-4c00-be99-f44d038ce110.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.120.12.1003" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-3f0caff0-c90d-427f-bf70-1a1727833395.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.93" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-d6015eee-7cc8-4ffa-9c6b-be0d963de16f.json"
+  },
+  "http://hl7.org/fhir/us/qicore/Library/QICore-ModelInfo|4.1.1" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.120.12.1002" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-dbfa238d-77b7-4c69-8957-9b88d8277701.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.292" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-f8395986-291b-40fc-b8e6-3b554099b2ec.json"
+  },
+  "http://hl7.org/fhir/us/core/CodeSystem/us-core-observation-category" : null,
+  "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/elm-measure-cqfm" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.101.12.1080" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-f155ea19-6052-4c44-93f8-e1172380f0b0.json"
+  },
+  "http://hl7.org/fhir/uv/cql/Library/FHIRHelpers|4.0.1" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.666.5.307" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-bfc1b5e9-fafd-454c-b9ef-bf9fa0a82a33.json"
+  },
   "http://fhir.org/guides/cqf/cpg/example/ValueSet/Apple" : null,
-  "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-mednotrequested" : null,
+  "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-medication" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.212" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-7e6a11c3-b7e4-4ab6-a5cb-82da7b7fd4a8.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.101.12.1001" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-735d870a-2ced-4e9e-9a1f-1d3a9b4b7c7a.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1045.139" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-dfe05c5d-e25c-49c7-af6b-fa3b38afc5db.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-fc669f09-343b-4a43-b071-f460b6f1b42a.json"
+  },
+  "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-medicationrequest" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-2d697627-1749-43ae-ad76-40517c4da700.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.308" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-804d45ca-2a84-4202-827d-34b7e717a3bc.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.309" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-5f81d544-acd7-497f-a016-741660524ad8.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1110.52" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-1d254414-78b0-4d11-b5ed-fcec2f588b5e.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.101.12.1024" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-547bcdc9-79d4-4afe-b8f9-df5daccfc0ee.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.424" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-e8efb8f5-cb0c-44d7-bfbe-b79f52cf7d54.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.101.12.1025" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-c0e504ce-3ac2-4a00-b397-513e079a6d97.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1045.152" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-f0b7171e-3c9b-4374-8602-4405df4b25b1.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1045.151" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-dd5d8a65-b6fc-4f6b-b8c2-43a7d92df6f5.json"
+  },
+  "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-observation" : null,
+  "http://hl7.org/fhir/uv/cql/Library/FHIRCommon|2.0.0" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1104.10" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-2d900f80-c090-45ed-a3df-b46d6f33d8d3.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.87" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-23a473d0-ec7d-4f78-a9e0-5a14ea2cf9d0.json"
+  },
   "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-condition" : null,
   "http://fhir.org/guides/cqf/common/Library/FHIR-ModelInfo|4.0.1" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.101.12.1031" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-42921953-a941-4590-b74f-4191502271cf.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1045.149" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-7fe80b99-9a51-4add-a3ac-9d96abf42bf5.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.101.12.1030" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-f695e132-f4d0-499f-aeaf-5b6645a84d84.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1110.62" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-a373bf28-1347-4291-b093-0169e5188033.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1029.206" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-91445fb9-2441-4df1-8fa8-1c4e14378f2f.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1116.89" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-1530561e-2174-416e-b350-0f2692ee0dcc.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1045.163" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-16939289-d50b-4019-86ac-bd1cd98c9f83.json"
+  },
+  "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-encounter" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.101.12.1016" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-f910a1df-c837-4163-8bd5-9469859c3807.json"
+  },
+  "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-mednotrequested" : null,
   "http://somewhere.org/fhir/uv/mycontentig/Library/FHIRHelpers|4.0.1" : null,
-  "http://utah.edu/fhir/lcs-cds/ValueSet/conditionclinical" : null
+  "http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cql-measure-cqfm" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1111.143" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-1058c5d4-ef28-461f-90b2-cd3ab55982ff.json"
+  },
+  "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-patient" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/1.3.6.1.4.1.33895.1.3.0.45" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-e2d29502-c03a-44bd-8517-fb565e07edb6.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.101.12.1022" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-b9d38022-c94a-455e-911f-0d15aece1c65.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1045.119" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-adae2b98-9347-4ed8-a32a-c9b321d01aa2.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.101.12.1023" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-67b67a37-d01b-443b-b286-dcebffad8635.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1147.197" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-855417f3-9fba-4f2f-b18c-0e33f7a91218.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.473" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-e8916175-0d91-43e1-9083-60bc533892ea.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1045.114" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-22689185-f619-4189-84e1-c1f23eab597b.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-edcfcde3-6a93-4552-86d4-a7cce5375787.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.209" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-e0bb7247-cf0c-41ed-a7dc-b97996fb013c.json"
+  },
+  "http://somewhere.org/fhir/uv/myig/Library/example" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.101.12.1008" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-80e0ed3e-930e-4287-ad2a-fd76145da5dc.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.464.1003.101.12.1048" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-100104e5-cc2d-4aa0-a957-c8b5194d40b2.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.207" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-daa18226-314b-4414-b640-93adb1363556.json"
+  },
+  "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-servicerequest" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1110.38" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-d5db8536-c937-49c5-bd60-13982f07d528.json"
+  },
+  "http://utah.edu/fhir/lcs-cds/ValueSet/conditionclinical" : null,
+  "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablemeasure" : null,
+  "http://hl7.org/fhir/us/qicore/StructureDefinition/qicore-coverage" : null,
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1045.129" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-820fdb06-7df3-456d-bba2-f296bf94cbd8.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.3.117.1.7.1.247" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-f7ef6d2c-b7c1-43ef-bac0-d724dc033734.json"
+  },
+  "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1045.127" : {
+    "server" : "https://tx.fhir.org/r4",
+    "filename" : "vs-d46218ba-ec89-4eb7-a1ad-fb56aec6cf37.json"
+  }
 }

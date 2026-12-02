@@ -1,55 +1,48 @@
 /*
-@update: BTR 2020-03-31 ->
-Incremented version to 2.0.0
+EXAMPLE ONLY: This library is an example for illustrating content IG development. It is not intended
+for use as production logic.
 
-@update: BTR 2022-05-26 ->
-Updated FHIR version to 4.0.1
-Updated FHIRHelpers version to 4.0.002
-Updated for AU 2022 Content
+For guidance on writing quality improvement logic with CQL, refer to the Using CQL With FHIR IG
+(https://hl7.org/fhir/uv/cql/), and for quality measures specifically, the CMS Quality Measure
+Development IG (https://build.fhir.org/ig/cqframework/cms-qmd/).
+*/
+/*
+@description: Supplemental data elements for use with clinical quality measures
+@comment: Written against base FHIR R4 so that it can be used in any jurisdiction. Race and ethnicity are
+not included, because their representation (such as the US Core race and ethnicity extensions) is
+jurisdiction-specific. A jurisdiction-specific content IG can add them in its own supplemental data library.
 
-@update: JSR 2023-07-18
-Updated "Payer" value set name to "Payer Type"
-
-@update: JSR 2023-07-20 ->
-Updated FHIRHelpers version to 4.3.000
+@update: BTR 2020-03-31 -> Incremented version to 2.0.0
+@update: BTR 2022-05-26 -> Updated FHIR version to 4.0.1, AU 2022 content
+@update: JSR 2023-07-18 -> Updated "Payer" value set name to "Payer Type"
+@update: 2026-12-01 -> Refactored from QICore to base FHIR; removed the US-specific race and ethnicity elements
 */
 library SupplementalDataElementsExample version '0.5.7-cibuild'
 
-using QICore version '4.1.1'
+using FHIR version '4.0.1'
 
-include FHIRHelpers version '4.0.1' called FHIRHelpers
+include hl7.fhir.uv.cql.FHIRHelpers version '4.0.1' called FHIRHelpers
+include hl7.fhir.uv.cql.FHIRCommon version '2.0.0' called FHIRCommon
 
-valueset "Ethnicity": 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.837'
-valueset "ONC Administrative Sex": 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1'
-valueset "Payer Type": 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.3591'
-valueset "Race": 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.836'
+codesystem "AdministrativeGender": 'http://terminology.hl7.org/CodeSystem/v3-AdministrativeGender'
+
+valueset "Payer Type": 'http://somewhere.org/fhir/uv/mycontentig/ValueSet/payer-type'
+
+code "Male": 'M' from "AdministrativeGender" display 'Male'
+code "Female": 'F' from "AdministrativeGender" display 'Female'
 
 context Patient
 
-define "SDE Ethnicity":
-  Patient.ethnicity E
-    return Tuple {
-      codes: { E.ombCategory } union E.detailed,
-      display: E.text
-    }
-
 define "SDE Payer":
-  [Coverage: type in "Payer Type"] Payer
+  [FHIR.Coverage: type in "Payer Type"] Payer
     return {
       code: Payer.type,
       period: Payer.period
     }
 
-define "SDE Race":
-  Patient.race R
-    return Tuple {
-      codes: R.ombCategory union R.detailed,
-      display: R.text
-    }
-
 define "SDE Sex":
   case
-      when Patient.gender = 'male' then Code { code: 'M', system: 'http://hl7.org/fhir/v3/AdministrativeGender', display: 'Male' }
-      when Patient.gender = 'female' then Code { code: 'F', system: 'http://hl7.org/fhir/v3/AdministrativeGender', display: 'Female' }
-      else null
-    end
+    when Patient.gender = 'male' then "Male"
+    when Patient.gender = 'female' then "Female"
+    else null
+  end

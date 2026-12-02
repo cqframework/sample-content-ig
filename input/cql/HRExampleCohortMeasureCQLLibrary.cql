@@ -1,24 +1,26 @@
+/*
+EXAMPLE ONLY: This library is an example for illustrating content IG development. It is not intended
+for use as production logic.
+
+For guidance on writing quality improvement logic with CQL, refer to the Using CQL With FHIR IG
+(https://hl7.org/fhir/uv/cql/), and for quality measures specifically, the CMS Quality Measure
+Development IG (https://build.fhir.org/ig/cqframework/cms-qmd/).
+*/
 library HRExampleCohortMeasureCQLLibrary version '0.5.7-cibuild'
 
-using QICore version '4.1.1'
+using FHIR version '4.0.1'
 
-include FHIRHelpers version '4.0.1' called FHIRHelpers
-include CQMCommonExample called CQMCommon
-include QICoreCommonExample called QICoreCommon
+include hl7.fhir.uv.cql.FHIRHelpers version '4.0.1' called FHIRHelpers
+include hl7.fhir.uv.cql.FHIRCommon version '2.0.0' called FHIRCommon
+
 include SupplementalDataElementsExample called SDE
 
 parameter "Measurement Period" Interval<DateTime>
 
 context Patient
 
-define "SDE Ethnicity":
-  SDE."SDE Ethnicity"
-
 define "SDE Payer":
   SDE."SDE Payer"
-
-define "SDE Race":
-  SDE."SDE Race"
 
 define "SDE Sex":
   SDE."SDE Sex"

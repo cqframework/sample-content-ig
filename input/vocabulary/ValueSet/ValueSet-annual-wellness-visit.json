@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "annual-wellness-visit",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/annual-wellness-visit",
+  "version": "0.5.7-cibuild",
+  "name": "AnnualWellnessVisit",
+  "title": "Annual Wellness Visit",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of annual wellness encounters, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "86013001",
+            "display": "Periodic reevaluation and management of healthy individual"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "outpatient-surgery-service",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/outpatient-surgery-service",
+  "version": "0.5.7-cibuild",
+  "name": "OutpatientSurgeryService",
+  "title": "Outpatient Surgery Service",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of outpatient (ambulatory) surgery encounters, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "110468005",
+            "display": "Ambulatory surgery"
+          }
+        ]
+      }
+    ]
+  }
+}

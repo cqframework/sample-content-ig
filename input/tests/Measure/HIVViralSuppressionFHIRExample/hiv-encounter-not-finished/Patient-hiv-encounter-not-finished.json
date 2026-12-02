@@ -1,0 +1,6 @@
+{
+  "resourceType": "Patient",
+  "id": "hiv-encounter-not-finished",
+  "gender": "female",
+  "birthDate": "1980-04-12"
+}

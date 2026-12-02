@@ -1,0 +1,6 @@
+{
+  "resourceType": "Patient",
+  "id": "stroke-exception-patient-refusal",
+  "gender": "male",
+  "birthDate": "1960-07-21"
+}

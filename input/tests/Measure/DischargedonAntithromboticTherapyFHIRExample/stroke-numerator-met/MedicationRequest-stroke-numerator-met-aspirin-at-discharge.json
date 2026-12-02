@@ -1,0 +1,30 @@
+{
+  "resourceType": "MedicationRequest",
+  "id": "stroke-numerator-met-aspirin-at-discharge",
+  "status": "active",
+  "intent": "order",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/medicationrequest-category",
+          "code": "discharge",
+          "display": "Discharge"
+        }
+      ]
+    }
+  ],
+  "medicationCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "7947003",
+        "display": "Aspirin-containing product"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/stroke-numerator-met"
+  },
+  "authoredOn": "2024-05-05T09:00:00Z"
+}

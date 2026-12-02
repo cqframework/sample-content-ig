@@ -1,5 +1,6 @@
 **Library**
-* [CQM Common (Experimental)](Library-CQMCommonExample.html)
+* [CQM Concepts (Experimental)](Library-CQMConceptsExample.html)
+* [CQM Elements (Experimental)](Library-CQMElementsExample.html)
 * [Dependency (Experimental)](Library-DependencyExample.html) 
 * [Discharged on Antithrombotic Therapy FHIR (Experimental)](Library-DischargedonAntithromboticTherapyFHIRExample.html) 
 * [Extension And Slicing (Experimental)](Library-ExtensionAndSlicingExample.html) 
@@ -7,7 +8,6 @@
 * [HIV Viral Suppression FHIR (Experimental)](Library-HIVViralSuppressionFHIRExample.html) 
 * [Hybrid Hospital-Wide Mortality FHIR (Experimental)](Library-HybridHospitalWideMortalityFHIRExample.html) 
 * [PHQ-9 Depression Scoring Logic (Experimental)](Library-PHQ9LogicExample.html) 
-* [QICore Common (Experimental)](Library-QICoreCommonExample.html) 
 * [Measure calculating scores from multiple questionnaires (Experimental)](Library-QuestionnaireMeasureExample.html) 
 * [Retrieve (Experimental)](Library-RetrieveExample.html) 
 * [Supplemental Data Elements (Experimental)](Library-SupplementalDataElementsExample.html) 

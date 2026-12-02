@@ -1,0 +1,18 @@
+{
+  "resourceType": "Procedure",
+  "id": "stroke-exclusion-comfort-measures-comfort-measures",
+  "status": "completed",
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "133918004",
+        "display": "Comfort measures"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/stroke-exclusion-comfort-measures"
+  },
+  "performedDateTime": "2024-05-01T09:00:00Z"
+}

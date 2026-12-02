@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "nonelective-inpatient-encounter",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/nonelective-inpatient-encounter",
+  "version": "0.5.7-cibuild",
+  "name": "NonelectiveInpatientEncounter",
+  "title": "Nonelective Inpatient Encounter",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of non-elective inpatient encounters, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "183452005",
+            "display": "Emergency hospital admission"
+          }
+        ]
+      }
+    ]
+  }
+}

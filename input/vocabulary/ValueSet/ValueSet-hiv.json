@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "hiv",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/hiv",
+  "version": "0.5.7-cibuild",
+  "name": "HIV",
+  "title": "HIV",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of HIV diagnoses, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "86406008",
+            "display": "Human immunodeficiency virus infection"
+          }
+        ]
+      }
+    ]
+  }
+}

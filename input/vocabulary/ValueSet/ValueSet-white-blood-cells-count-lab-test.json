@@ -1,0 +1,25 @@
+{
+  "resourceType": "ValueSet",
+  "id": "white-blood-cells-count-lab-test",
+  "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/white-blood-cells-count-lab-test",
+  "version": "0.5.7-cibuild",
+  "name": "WhiteBloodCellsCountLabTest",
+  "title": "White Blood Cells Count Lab Test",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-01",
+  "description": "Example value set of white blood cell count laboratory tests, for illustrating content IG development. Its codes are illustrative only, and it is not intended for use as production terminology.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "concept": [
+          {
+            "code": "6690-2",
+            "display": "Leukocytes [#/volume] in Blood by Automated count"
+          }
+        ]
+      }
+    ]
+  }
+}

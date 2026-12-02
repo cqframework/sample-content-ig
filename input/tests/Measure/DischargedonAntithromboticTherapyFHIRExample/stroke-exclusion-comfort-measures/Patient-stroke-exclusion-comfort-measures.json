@@ -1,0 +1,6 @@
+{
+  "resourceType": "Patient",
+  "id": "stroke-exclusion-comfort-measures",
+  "gender": "male",
+  "birthDate": "1960-07-21"
+}

@@ -1,0 +1,19 @@
+// Test configuration read by the VS Code CQL extension (cqframework.cql) when executing CQL.
+// See input/tests/README.md.
+{
+  "parameters": [
+    // Library-level parameters: matched by the .cql file name. Values are CQL literals, not JSON.
+    {
+      "library": "HIVViralSuppressionFHIRExample",
+      "parameters": [
+        { "name": "Measurement Period", "type": "Interval<DateTime>", "value": "Interval[@2024-01-01T00:00:00.0, @2025-01-01T00:00:00.0)" }
+      ]
+    },
+    {
+      "library": "DischargedonAntithromboticTherapyFHIRExample",
+      "parameters": [
+        { "name": "Measurement Period", "type": "Interval<DateTime>", "value": "Interval[@2024-01-01T00:00:00.0, @2025-01-01T00:00:00.0)" }
+      ]
+    }
+  ]
+}

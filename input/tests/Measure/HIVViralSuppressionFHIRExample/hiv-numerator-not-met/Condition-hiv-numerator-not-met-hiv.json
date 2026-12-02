@@ -1,0 +1,33 @@
+{
+  "resourceType": "Condition",
+  "id": "hiv-numerator-not-met-hiv",
+  "clinicalStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+        "code": "active"
+      }
+    ]
+  },
+  "verificationStatus": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+        "code": "confirmed"
+      }
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "86406008",
+        "display": "Human immunodeficiency virus infection"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/hiv-numerator-not-met"
+  },
+  "onsetDateTime": "2019-05-01"
+}
