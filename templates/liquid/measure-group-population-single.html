@@ -45,11 +45,11 @@
         {% endif %}
         {% if include.population.description.exists() %}
           <em>Description</em>:
-          <p class="tab-one" style="white-space: pre-line">{{include.population.description}}</p>
+          <div class="tab-one" style="white-space: pre-line">{{include.population.description}}</div>
         {% else %}
           {% if include.population.criteria.description.exists() %}
           <em>Description</em>:
-          <p class="tab-one" style="white-space: pre-line">{{include.population.criteria.description}}</p>
+          <div class="tab-one" style="white-space: pre-line">{{include.population.criteria.description}}</div>
           {% endif %}
         {% endif %}
         {% if include.population.criteria.exists() %}
