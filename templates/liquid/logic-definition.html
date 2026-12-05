@@ -12,6 +12,9 @@
     {% assign dlibraryName = include.extension.extension.where(url = 'libraryName').value %}
     {% assign dname = include.extension.extension.where(url = 'name').value %}
     {% assign ddefinitionUrl = dlibraryName.lower().replace(' ', '-') + '-' + dname.lower().replace(' ', '-') %}
+    {% if statementExtension.value.matches('(?s).*define\\s+((public|private)\\s+)?(fluent\\s+)?function\\s.*') %}
+      {% assign ddefinitionUrl = ddefinitionUrl + '-' + include.extension.extension.where(url = 'displaySequence').value.toString() %}
+    {% endif %}
     {% if ddefinitionUrl.exists() %}
       <a name="{{ddefinitionUrl}}"> </a>
     {% endif %}
