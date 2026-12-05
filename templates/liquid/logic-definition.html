@@ -12,7 +12,8 @@
     {% assign dlibraryName = include.extension.extension.where(url = 'libraryName').value %}
     {% assign dname = include.extension.extension.where(url = 'name').value %}
     {% assign ddefinitionUrl = dlibraryName.lower().replace(' ', '-') + '-' + dname.lower().replace(' ', '-') %}
-    {% if statementExtension.value.matches('(?s).*define\\s+((public|private)\\s+)?(fluent\\s+)?function\\s.*') %}
+    {% assign dstatement = statementExtension.value %}
+    {% if dstatement.contains('define function ') or dstatement.contains('define fluent function ') or dstatement.contains('define public function ') or dstatement.contains('define private function ') or dstatement.contains('define public fluent function ') or dstatement.contains('define private fluent function ') %}
       {% assign ddefinitionUrl = ddefinitionUrl + '-' + include.extension.extension.where(url = 'displaySequence').value.toString() %}
     {% endif %}
     {% if ddefinitionUrl.exists() %}
