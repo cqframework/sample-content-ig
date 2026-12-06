@@ -1,0 +1,8 @@
+{% if include.content.hasValue() %}
+{%include row-start.html %}
+{%include row-header.html header=include.header %}
+<td class="content-container">{{include.content.toString() || markdownify}}</td>
+{%include row-end.html %}
+{% else %}
+{%include default.html header=include.header content=include.content displayNone=include.displayNone %}
+{% endif %}

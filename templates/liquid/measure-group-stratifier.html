@@ -20,7 +20,8 @@
       {% endif %}
     {% endif %}
     {% if stratifier.description.exists() %}
-      <em>Description</em>: {{stratifier.description}}
+      <em>Description</em>:
+      <div class="tab-one">{{stratifier.description.toString() || markdownify}}</div>
     {% endif %}
     {% for extension in stratifier.extension.where(url='http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-appliesTo' or url='http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-appliesTo') %}
       <br />
