@@ -6,8 +6,8 @@
 {% for supplementalDataGuidance in include.measure.extension.where(url = 'http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-supplementalDataGuidance' or url = 'http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-supplementalDataGuidance') %}
   {% if supplementalDataGuidance.extension.where(url = 'guidance').exists() %}
     {% if supplementalDataGuidance.extension.where(url = 'usage').exists() %}
-    {% assign gusage = supplementalDataGuidance.extension.where(url = 'usage').first().value %}
-    {% assign gheader = iif(gusage.text.exists(), gusage.text, iif(gusage.coding.first().display.exists(), gusage.coding.first().display, gusage.coding.first().code)) + ' Guidance' %}
+    {% assign glabel = iif(supplementalDataGuidance.extension.where(url = 'usage').first().value.text.exists(), supplementalDataGuidance.extension.where(url = 'usage').first().value.text, iif(supplementalDataGuidance.extension.where(url = 'usage').first().value.coding.first().display.exists(), supplementalDataGuidance.extension.where(url = 'usage').first().value.coding.first().display, supplementalDataGuidance.extension.where(url = 'usage').first().value.coding.first().code)) %}
+    {% assign gheader = iif(glabel.endsWith('Guidance'), glabel, glabel + ' Guidance') %}
     {% else %}
     {% assign gheader = 'Supplemental Data Guidance' %}
     {% endif %}
