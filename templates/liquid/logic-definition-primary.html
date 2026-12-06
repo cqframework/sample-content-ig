@@ -12,7 +12,11 @@
   <td>
     {% assign slibraryName = include.extension.extension.where(url = 'libraryName').value %}
     {% assign sname = include.extension.extension.where(url = 'name').value %}
-    {% assign sdefinitionUrl = slibraryName.lower().replace(' ', '-') + '-' + sname.lower().replace(' ', '-') %}
+    {% assign sdefinitionUrl = slibraryName.lower().replace(' ', '-') + '-' + sname.lower().replace(' ', '-').replace('+', '-plus') %}
+    {% assign sstatement = statementExtension.value %}
+    {% if sstatement.contains('define function ') or sstatement.contains('define fluent function ') or sstatement.contains('define public function ') or sstatement.contains('define private function ') or sstatement.contains('define public fluent function ') or sstatement.contains('define private fluent function ') %}
+      {% assign sdefinitionUrl = sdefinitionUrl + '-' + include.extension.extension.where(url = 'displaySequence').value.toString() %}
+    {% endif %}
     {% if include.groupKey.exists() and include.populationKey.exists() %}
       {% assign popDefAnchor = include.groupKey + '-' + populationKey %}
       <a name="{{popDefAnchor}}"> </a>
