@@ -1,4 +1,7 @@
 {% for definitionTerm in include.resource.extension.where(url = 'http://hl7.org/fhir/StructureDefinition/cqf-definitionTerm') %}
   {%assign termvalue = definitionTerm.extension.where(url = 'term').value + ': ' + definitionTerm.extension.where(url = 'definition').value %}
-  {%include default.html header='Definition (Term)' content=termvalue %}
+  {%include row-start.html %}
+  {%include row-header.html header='Definition (Term)' %}
+  <td class="content-container">{{termvalue || markdownify}}</td>
+  {%include row-end.html %}
 {% endfor %}
