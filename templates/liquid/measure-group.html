@@ -9,7 +9,7 @@
     {%include section-header.html header='Measure Rate (Group)' %}
   {% endif %}
   {% if group.description.exists() %}
-    {%include default.html header='Summary' content=group.description %}
+    {%include default-markdown.html header='Summary' content=group.description %}
   {% endif %}
   {%include measure-group-scoring.html group=group groupKey=groupKey measure=include.measure %}
   {%include measure-group-population.html group=group groupKey=groupKey measure=include.measure %}

@@ -25,5 +25,5 @@
   {%include default.html header='Risk Adjustment' content=riskAdjustment.value %}
 {% endfor %}
 {% for rateAggregation in include.group.extension.where(url = 'http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-rateAggregation' or url = 'http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-rateAggregation') %}
-  {%include default.html header='Rate Aggregation' content=rateAggregation.value %}
+  {%include default-markdown.html header='Rate Aggregation' content=rateAggregation.value %}
 {% endfor %}

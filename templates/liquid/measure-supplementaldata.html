@@ -48,7 +48,8 @@
       {% endfor %}
     {% endif %}
     {% if sde.description.exists() %}
-      <em>Description</em>: {{sde.description}}
+      <em>Description</em>:
+      <div class="tab-one">{{sde.description.toString() || markdownify}}</div>
     {% endif %}
     {% if sde.criteria.exists() %}
       {% if sde.criteria.language.startsWith('text/cql') and sde.criteria.expression.exists() %}
