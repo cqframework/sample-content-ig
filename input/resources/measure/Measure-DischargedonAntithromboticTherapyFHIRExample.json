@@ -301,6 +301,15 @@
             {
               "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Measure.group.population.linkId",
               "valueString": "99961E3A-EFC4-4858-A3EE-F7F1D5B222FB"
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/cqf-supportingEvidenceDefinition",
+              "valueExpression": {
+                "name": "DischargeAntithromboticTherapy",
+                "description": "The antithrombotic therapy prescribed at discharge during the encounter, which puts the encounter in the numerator.",
+                "language": "text/cql-identifier",
+                "expression": "Discharge Antithrombotic Therapy"
+              }
             }
           ],
           "code": {
