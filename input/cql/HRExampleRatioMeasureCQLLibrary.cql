@@ -57,10 +57,14 @@ define "RAV Patient Too Young at Start of Measurement Period":
 define "RAV Patient Too Old at Start of Measurement Period":
   AgeInYearsAt(date from start of "Measurement Period") > 80
 
+/*
+The second initial population is encounter-based, to illustrate a ratio measure whose two initial
+populations have different population bases (the cqm-populationBasis extension on each population).
+*/
 define "Initial Population2":
-  AgeInYearsAt(date from 
-    end of "Measurement Period"
-  ) in Interval[19, 76]
+  [Encounter] E
+    where E.status = 'finished'
+      and E.period during "Measurement Period"
 
 define "Denominator2":
   "Initial Population2"

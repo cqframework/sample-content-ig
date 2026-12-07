@@ -19,4 +19,7 @@
 {%include default-markdown.html header='Rate Aggregation' content=include.measure.rateAggregation %}
 {%include default.html header='Rationale' content=include.measure.rationale %}
 {%include default.html header='Clinical Recommendation Statement' content=include.measure.clinicalRecommendationStatement %}
+{%assign renderMissingElements = include.measure.extension.where(url='http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-renderMissingElements').value %}
+{%include default-markdown.html header='Limitations' content=include.measure.extension.where(url = 'http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-limitations').value displayNone=renderMissingElements %}
+{%include default-markdown.html header='Trending Issues' content=include.measure.extension.where(url = 'http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-trendingIssues').value displayNone=renderMissingElements %}
 {%include knowledge-artifact-guidance.html resource=include.measure %}

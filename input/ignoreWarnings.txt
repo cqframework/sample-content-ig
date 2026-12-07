@@ -8,7 +8,8 @@
 %should have an OID assigned to cater for possible use with OID based terminology systems%
 
 # Measures can report tuple results (SDE Payer, and the TJC comfort measures intervention)
-%Result type List of tuple of % is not supported; implementations may not be able to use the result of this expression
+%of definition SDE Payer is not supported; implementations may not be able to use the result of this expression
+%of definition Intervention Comfort Measures is not supported; implementations may not be able to use the result of this expression
 
 # The template renders the logic of each included library on a page, so FHIRHelpers anchors repeat; this needs a template fix
 %The html source has duplicate anchor Ids: fhirhelpers-%
