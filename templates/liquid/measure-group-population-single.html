@@ -74,6 +74,29 @@
         {% for aggregateMethod in include.population.extension.where(url = 'http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-aggregateMethod' or url = 'http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-aggregateMethod') %}
           <em>Aggregate method</em>: {{aggregateMethod.value}}
         {% endfor %}
+        {% for supportingEvidence in include.population.extension.where(url = 'http://hl7.org/fhir/StructureDefinition/cqf-supportingEvidenceDefinition') %}
+          {% assign seLogic = 'none' %}
+          {% if supportingEvidence.value.language.startsWith('text/cql') %}
+            {% for logicDefinition in include.measure.contained.where(id.contains('effective-data-requirements')).extension.where(url = 'http://hl7.org/fhir/StructureDefinition/cqf-logicDefinition' or url = 'http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-logicDefinition') %}
+              {% if logicDefinition.extension.where(url = 'name').value = supportingEvidence.value.expression %}
+                {% assign seLogic = 'found' %}
+              {% endif %}
+            {% endfor %}
+          {% endif %}
+          <br/><em>Supporting evidence</em>{% if supportingEvidence.value.name.exists() %} ({{supportingEvidence.value.name}}){% endif %}:
+          {% if seLogic = 'found' %}
+            {% assign seAnchor = '#' + include.groupKey + '-' + populationKey + '-' + supportingEvidence.value.name %}
+            <a href="{{seAnchor}}">{{supportingEvidence.value.expression}}</a>
+          {% else %}
+            {{supportingEvidence.value.expression}}
+          {% endif %}
+          {% if supportingEvidence.value.description.exists() %}
+            <div class="tab-one">{{supportingEvidence.value.description.toString() || markdownify}}</div>
+          {% endif %}
+          {% for seCoding in supportingEvidence.value.extension.where(url = 'http://hl7.org/fhir/StructureDefinition/expression-coding') %}
+            <div class="tab-one"><em>Code</em>: {%include coding.html content=seCoding.value %}</div>
+          {% endfor %}
+        {% endfor %}
       </td>
     </tr>
   {% endif %}

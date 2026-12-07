@@ -236,6 +236,15 @@
             {
               "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Measure.group.population.linkId",
               "valueString": "E492BC05-FD48-4459-8574-5CF67CC14C66"
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/cqf-supportingEvidenceDefinition",
+              "valueExpression": {
+                "name": "MostRecentViralLoad",
+                "description": "The most recent viral load test in the measurement period, whose result determines whether the patient is in the numerator.",
+                "language": "text/cql-identifier",
+                "expression": "Most Recent Viral Load Test During Measurement Period"
+              }
             }
           ],
           "code": {

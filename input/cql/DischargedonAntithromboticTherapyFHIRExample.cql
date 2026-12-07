@@ -51,6 +51,14 @@ define "Numerator":
     with "Antithrombotic Therapy at Discharge" DischargeAntithrombotic
       such that DischargeAntithrombotic.authoredOn during IschemicStrokeEncounter.period
 
+/*
+Supporting evidence for the Numerator: the population basis is Encounter, so supporting evidence is a
+function that takes the encounter, in the same way as a measure observation function.
+*/
+define function "Discharge Antithrombotic Therapy"(encounter FHIR.Encounter):
+  "Antithrombotic Therapy at Discharge" DischargeAntithrombotic
+    where DischargeAntithrombotic.authoredOn during encounter.period
+
 define "Antithrombotic Therapy at Discharge":
   [FHIR.MedicationRequest: "Antithrombotic Therapy for Ischemic Stroke"] Antithrombotic
     where ( Antithrombotic.isCommunity()

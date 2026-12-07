@@ -46,3 +46,16 @@
       {% endif %}
     {% endif %}
   {% endif %}
+  {% for supportingEvidence in include.population.extension.where(url = 'http://hl7.org/fhir/StructureDefinition/cqf-supportingEvidenceDefinition') %}
+    {% if supportingEvidence.value.language.startsWith('text/cql') %}
+      {% for extension in include.contained.extension.where(url = 'http://hl7.org/fhir/StructureDefinition/cqf-logicDefinition' or url = 'http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-logicDefinition') %}
+        {% if extension.extension.where(url = 'name').value = supportingEvidence.value.expression %}
+          {%assign populationLinkId = include.population.extension.where(url.endsWith('linkId')).value %}
+          {%assign populationKey = iif(populationLinkId.exists(), populationLinkId, iif(include.population.id.exists(), include.population.id, include.population.code.coding.first().code)) %}
+          {%assign seKey = populationKey + '-' + supportingEvidence.value.name %}
+          {%assign seHeader = 'Supporting Evidence (' + supportingEvidence.value.name + ')' %}
+          {%include logic-definition-primary.html extension=extension header=seHeader groupKey=include.groupKey populationKey=seKey %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+  {% endfor %}

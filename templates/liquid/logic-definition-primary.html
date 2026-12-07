@@ -18,7 +18,7 @@
       {% assign sdefinitionUrl = sdefinitionUrl + '-' + include.extension.extension.where(url = 'displaySequence').value.toString() %}
     {% endif %}
     {% if include.groupKey.exists() and include.populationKey.exists() %}
-      {% assign popDefAnchor = include.groupKey + '-' + populationKey %}
+      {% assign popDefAnchor = include.groupKey + '-' + include.populationKey %}
       <a name="{{popDefAnchor}}"> </a>
     {% endif %}
     <pre class="content-container highlight language-cql" style="border: none;"><code class="language-cql">{{statementExtension.value.escape('html')}}</code></pre>
