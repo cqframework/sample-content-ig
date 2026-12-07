@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "annual-wellness-visit",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/annual-wellness-visit",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "AnnualWellnessVisit",
   "title": "Annual Wellness Visit",
   "status": "draft",

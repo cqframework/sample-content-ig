@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "HRExampleCVMeasureCQLLibrary",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/HRExampleCVMeasureCQLLibrary",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "HRExampleCVMeasureCQLLibrary",
   "title": "HR Example Continuous Variable Measure CQL Library",
   "status": "draft",

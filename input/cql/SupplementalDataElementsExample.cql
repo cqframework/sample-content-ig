@@ -17,7 +17,7 @@ jurisdiction-specific. A jurisdiction-specific content IG can add them in its ow
 @update: JSR 2023-07-18 -> Updated "Payer" value set name to "Payer Type"
 @update: 2026-12-01 -> Refactored from QICore to base FHIR; removed the US-specific race and ethnicity elements
 */
-library SupplementalDataElementsExample version '0.5.7'
+library SupplementalDataElementsExample version '0.5.8-cibuild'
 
 using FHIR version '4.0.1'
 

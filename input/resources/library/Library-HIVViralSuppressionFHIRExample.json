@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "HIVViralSuppressionFHIRExample",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/HIVViralSuppressionFHIRExample",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "HIVViralSuppressionFHIRExample",
   "title": "HIV Viral Suppression FHIR Example Logic",
   "status": "draft",

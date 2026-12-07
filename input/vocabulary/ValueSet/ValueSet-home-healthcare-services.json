@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "home-healthcare-services",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/home-healthcare-services",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "HomeHealthcareServices",
   "title": "Home Healthcare Services",
   "status": "draft",

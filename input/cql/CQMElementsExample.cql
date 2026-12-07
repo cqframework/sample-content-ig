@@ -18,7 +18,7 @@ logic is based on the "Hospitalization Encounters" function: group the encounter
 event first, then use the hospitalization() accessors on the result, rather than looking back for prior
 emergency department or observation encounters from each inpatient encounter.
 */
-library CQMElementsExample version '0.5.7'
+library CQMElementsExample version '0.5.8-cibuild'
 
 using FHIR version '4.0.1'
 

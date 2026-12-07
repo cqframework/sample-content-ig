@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "DischargedonAntithromboticTherapyFHIRExample",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/DischargedonAntithromboticTherapyFHIRExample",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "DischargedonAntithromboticTherapyFHIRExample",
   "title": "Discharged on Antithrombotic Therapy FHIR Example Logic",
   "status": "draft",

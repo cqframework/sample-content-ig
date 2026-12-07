@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "TJCOverallExample",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/TJCOverallExample",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "TJCOverallExample",
   "title": "TJC Overall Example",
   "status": "draft",

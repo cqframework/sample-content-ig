@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "payer-type",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/payer-type",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "PayerType",
   "title": "Payer Type",
   "status": "draft",
