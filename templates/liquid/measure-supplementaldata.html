@@ -40,7 +40,7 @@
     {% if sde.usage.exists() %}
       {% for usage in sde.usage %}
         {% if usage.coding.first().display.exists() %}
-          <em>Usage Code</em>: {{usage.coding.first().display}}
+          <em>Usage Code</em>: {{usage.coding.first().display.escape('html')}}
         {% else %}
           <em>Usage Code</em>: {{usage}}
         {% endif %}

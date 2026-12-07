@@ -3,10 +3,10 @@
     <th scope="row" class="row-header">Direct Reference Code</th>
     <td class="content-container">
       {% if directReferenceCode.value.display.exists() %}
-        <em>Display</em>: {{directReferenceCode.value.display}}
+        <em>Display</em>: {{directReferenceCode.value.display.escape('html')}}
         <br />
       {% endif %}
-      <em>Code</em>: {{directReferenceCode.value.code}}
+      <em>Code</em>: {{directReferenceCode.value.code.escape('html')}}
       <br />
       <em>System</em>: <tt>{{directReferenceCode.value.system.toString()}}</tt>
     </td>
