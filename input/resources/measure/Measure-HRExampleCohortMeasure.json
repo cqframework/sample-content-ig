@@ -75,6 +75,18 @@
     {
       "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-renderMissingElements",
       "valueBoolean": true
+    },
+    {
+      "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-limitations",
+      "valueMarkdown": "**Limitations**\n\n* Free text (markdown).\n\n* Identifies limitations to note when interpreting the measure's results or comparing them across settings, such as potential selection biases and confounding factors.\n\n* Represented with the [CQM Limitations](http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-limitations) extension."
+    },
+    {
+      "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-trendingIssues",
+      "valueMarkdown": "**Trending Issues**\n\n* Free text (markdown).\n\n* Identifies issues that might affect the interpretation of trends in the measure's results, such as changes in data quality, coding standards or classifications (for example, a new version of a code system).\n\n* Represented with the [CQM Trending Issues](http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-trendingIssues) extension."
+    },
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/artifact-authoritativeSource",
+      "valueUri": "http://example.org/measures/HRExampleCohortMeasure"
     }
   ],
   "url": "http://somewhere.org/fhir/uv/mycontentig/Measure/HRExampleCohortMeasure",
@@ -234,10 +246,11 @@
             "coding": [
               {
                 "system": "http://unitsofmeasure.org",
-                "code": "Scoring Unit Field",
-                "display": "Scoring Unit Field"
+                "code": "%",
+                "display": "percent"
               }
-            ]
+            ],
+            "text": "Scoring Unit Field"
           }
         },
         {
@@ -435,10 +448,11 @@
             "coding": [
               {
                 "system": "http://unitsofmeasure.org",
-                "code": "Scoring Unit Field",
-                "display": "Scoring Unit Field"
+                "code": "%",
+                "display": "percent"
               }
-            ]
+            ],
+            "text": "Scoring Unit Field"
           }
         },
         {

@@ -3,6 +3,7 @@
 {%include default.html header='Subtitle' content=include.resource.subtitle %}
 {%include default.html header='Version' content=include.resource.version %}
 {%include knowledge-artifact-identifier.html resource=include.resource %}
+{%include default.html header='Authoritative Source' content=include.resource.extension.where(url = 'http://hl7.org/fhir/StructureDefinition/artifact-authoritativeSource').value %}
 {%include period.html header='Effective Period' period=include.resource.effectivePeriod %}
 {%include default.html header='Approval Date' content=include.resource.approvalDate %}
 {%include default.html header='Last Review Date' content=include.resource.lastReviewDate %}

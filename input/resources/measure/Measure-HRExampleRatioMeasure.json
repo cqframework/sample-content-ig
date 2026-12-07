@@ -75,6 +75,18 @@
     {
       "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-renderMissingElements",
       "valueBoolean": true
+    },
+    {
+      "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-limitations",
+      "valueMarkdown": "**Limitations**\n\n* Free text (markdown).\n\n* Identifies limitations to note when interpreting the measure's results or comparing them across settings, such as potential selection biases and confounding factors.\n\n* Represented with the [CQM Limitations](http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-limitations) extension."
+    },
+    {
+      "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-trendingIssues",
+      "valueMarkdown": "**Trending Issues**\n\n* Free text (markdown).\n\n* Identifies issues that might affect the interpretation of trends in the measure's results, such as changes in data quality, coding standards or classifications (for example, a new version of a code system).\n\n* Represented with the [CQM Trending Issues](http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-trendingIssues) extension."
+    },
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/artifact-authoritativeSource",
+      "valueUri": "http://example.org/measures/HRExampleRatioMeasure"
     }
   ],
   "url": "http://somewhere.org/fhir/uv/mycontentig/Measure/HRExampleRatioMeasure",
@@ -243,10 +255,11 @@
             "coding": [
               {
                 "system": "http://unitsofmeasure.org",
-                "code": "Scoring Unit Field",
-                "display": "Scoring Unit Field"
+                "code": "%",
+                "display": "percent"
               }
-            ]
+            ],
+            "text": "Scoring Unit Field"
           }
         },
         {
@@ -340,6 +353,10 @@
           "id": "InitialPopulation_1_1",
           "extension": [
             {
+              "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-populationBasis",
+              "valueCode": "boolean"
+            },
+            {
               "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Measure.group.population.linkId",
               "valueString": "InitialPopulation_1_1"
             }
@@ -363,6 +380,10 @@
           "id": "InitialPopulation_1_2",
           "extension": [
             {
+              "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-populationBasis",
+              "valueCode": "Encounter"
+            },
+            {
               "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Measure.group.population.linkId",
               "valueString": "InitialPopulation_1_2"
             }
@@ -385,6 +406,10 @@
         {
           "id": "Denominator_1",
           "extension": [
+            {
+              "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-populationBasis",
+              "valueCode": "boolean"
+            },
             {
               "url": "http://hl7.org/fhir/StructureDefinition/cqf-criteriaReference",
               "valueString": "InitialPopulation_1_1"
@@ -413,6 +438,10 @@
           "id": "DenominatorExclusion_1",
           "extension": [
             {
+              "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-populationBasis",
+              "valueCode": "boolean"
+            },
+            {
               "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-Measure.group.population.linkId",
               "valueString": "DenominatorExclusion_1"
             }
@@ -436,6 +465,10 @@
           "id": "Numerator_1",
           "extension": [
             {
+              "url": "http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-populationBasis",
+              "valueCode": "Encounter"
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/cqf-criteriaReference",
               "valueString": "InitialPopulation_1_2"
             },
@@ -456,7 +489,7 @@
           "description": "**Numerator Description Field in Population Criteria Tab of MADiE UI**\n\n* Free text.\n\n* Character limit not determined.\n\n* Numerator required field selected by dropdown (Defines from CQL Editor Tab).\n\n**QDM Equivalent: Numerator**",
           "criteria": {
             "language": "text/cql-identifier",
-            "expression": "Numerator"
+            "expression": "Numerator2"
           }
         }
       ],

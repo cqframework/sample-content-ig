@@ -65,6 +65,9 @@
             <em>Criteria</em>: {{include.population.criteria.expression}}
           {% endif %}
         {% endif %}
+        {% for populationBasis in include.population.extension.where(url = 'http://hl7.org/fhir/uv/cqm/StructureDefinition/cqm-populationBasis') %}
+          <br/><em>Basis</em>: {{populationBasis.value}}
+        {% endfor %}
         {% for criteriaReference in include.population.extension.where(url = 'http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/cqfm-criteriaReference' or url = 'http://hl7.org/fhir/StructureDefinition/cqf-criteriaReference') %}
           <br/><em>Input population</em>: {{criteriaReference.value}}
         {% endfor %}
