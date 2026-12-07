@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "antithrombotic-therapy-for-ischemic-stroke",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/antithrombotic-therapy-for-ischemic-stroke",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "AntithromboticTherapyforIschemicStroke",
   "title": "Antithrombotic Therapy for Ischemic Stroke",
   "status": "draft",

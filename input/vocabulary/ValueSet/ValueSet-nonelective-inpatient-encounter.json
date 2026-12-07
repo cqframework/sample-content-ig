@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "nonelective-inpatient-encounter",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/nonelective-inpatient-encounter",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "NonelectiveInpatientEncounter",
   "title": "Nonelective Inpatient Encounter",
   "status": "draft",

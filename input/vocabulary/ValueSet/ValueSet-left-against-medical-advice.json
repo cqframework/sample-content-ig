@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "left-against-medical-advice",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/left-against-medical-advice",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "LeftAgainstMedicalAdvice",
   "title": "Left Against Medical Advice",
   "status": "draft",

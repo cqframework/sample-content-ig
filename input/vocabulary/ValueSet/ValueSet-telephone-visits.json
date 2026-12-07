@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "telephone-visits",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/telephone-visits",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "TelephoneVisits",
   "title": "Telephone Visits",
   "status": "draft",

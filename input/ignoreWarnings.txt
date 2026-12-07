@@ -33,3 +33,18 @@
 
 # The example value sets don't pin code system versions
 %There are multiple different potential matches for the url 'http://terminology.hl7.org/CodeSystem/v3-ActCode'%
+
+# Measures conform to several profiles (CRMI and CQM), and each profile slices only the extensions it defines, so extensions defined by the others don't match its slices
+%This element does not match any known slice defined in the profile %
+
+# The publisher pins canonical references to the versions it resolves (pin-canonicals), as intended
+%Pinned the version of %
+
+# The artifacts in this IG are examples for illustrating content IG development, so they don't need OIDs
+%could usefully have an OID assigned%
+
+# The CQL logic in the effective data requirements contains comparison operators such as '<', which the templates escape
+%The string value contains text that looks like embedded HTML tags%
+
+# The DependencyExample narrative links to the locally built (dev) sample-ig dependency
+%Hyperlink scheme 'file' in %

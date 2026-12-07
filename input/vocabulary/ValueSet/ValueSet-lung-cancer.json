@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "lung-cancer",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/lung-cancer",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "LungCancer",
   "title": "Lung Cancer",
   "status": "draft",

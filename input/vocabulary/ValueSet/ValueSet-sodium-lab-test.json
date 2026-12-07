@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "sodium-lab-test",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/sodium-lab-test",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "SodiumLabTest",
   "title": "Sodium Lab Test",
   "status": "draft",

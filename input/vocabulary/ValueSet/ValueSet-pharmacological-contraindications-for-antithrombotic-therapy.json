@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "pharmacological-contraindications-for-antithrombotic-therapy",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/pharmacological-contraindications-for-antithrombotic-therapy",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "PharmacologicalContraindicationsForAntithromboticTherapy",
   "title": "Pharmacological Contraindications For Antithrombotic Therapy",
   "status": "draft",

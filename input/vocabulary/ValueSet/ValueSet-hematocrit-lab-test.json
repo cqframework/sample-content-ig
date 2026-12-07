@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "hematocrit-lab-test",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/hematocrit-lab-test",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "HematocritLabTest",
   "title": "Hematocrit Lab Test",
   "status": "draft",

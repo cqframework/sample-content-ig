@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "office-visit",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/office-visit",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "OfficeVisit",
   "title": "Office Visit",
   "status": "draft",

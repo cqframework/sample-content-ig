@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "CQMElementsExample",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/CQMElementsExample",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "CQMElementsExample",
   "title": "CQM Elements Example",
   "status": "draft",

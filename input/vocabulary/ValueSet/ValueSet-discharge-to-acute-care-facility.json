@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "discharge-to-acute-care-facility",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/discharge-to-acute-care-facility",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "DischargeToAcuteCareFacility",
   "title": "Discharge To Acute Care Facility",
   "status": "draft",

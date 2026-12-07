@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "ExtensionAndSlicingExample",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/ExtensionAndSlicingExample",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "ExtensionAndSlicingExample",
   "title": "Extension and Slicing Example",
   "status": "draft",
