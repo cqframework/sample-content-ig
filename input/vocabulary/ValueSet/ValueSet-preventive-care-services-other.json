@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "preventive-care-services-other",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/preventive-care-services-other",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "PreventiveCareServicesOther",
   "title": "Preventive Care Services Other",
   "status": "draft",

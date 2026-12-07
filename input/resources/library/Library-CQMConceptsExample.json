@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "CQMConceptsExample",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/CQMConceptsExample",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "CQMConceptsExample",
   "title": "CQM Concepts Example",
   "status": "draft",

@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "DailyAppleLogic",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/DailyAppleLogic",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "DailyAppleLogic",
   "title": "Daily Apple Logic",
   "status": "draft",

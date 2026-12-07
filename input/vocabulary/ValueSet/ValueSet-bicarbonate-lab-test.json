@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "bicarbonate-lab-test",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/bicarbonate-lab-test",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "BicarbonateLabTest",
   "title": "Bicarbonate Lab Test",
   "status": "draft",

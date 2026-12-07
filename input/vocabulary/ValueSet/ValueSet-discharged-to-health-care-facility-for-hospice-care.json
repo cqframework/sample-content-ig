@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "discharged-to-health-care-facility-for-hospice-care",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/discharged-to-health-care-facility-for-hospice-care",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "DischargedtoHealthCareFacilityforHospiceCare",
   "title": "Discharged to Health Care Facility for Hospice Care",
   "status": "draft",

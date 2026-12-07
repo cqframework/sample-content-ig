@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "heart-rate",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/heart-rate",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "HeartRate",
   "title": "Heart Rate",
   "status": "draft",

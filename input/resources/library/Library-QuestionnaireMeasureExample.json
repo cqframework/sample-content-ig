@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "QuestionnaireMeasureExample",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/QuestionnaireMeasureExample",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "QuestionnaireMeasureExample",
   "title": "Questionnaire Measure Example Logic",
   "status": "draft",

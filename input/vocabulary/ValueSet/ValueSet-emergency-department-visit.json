@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "emergency-department-visit",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/emergency-department-visit",
-  "version": "0.5.7",
+  "version": "0.5.8-cibuild",
   "name": "EmergencyDepartmentVisit",
   "title": "Emergency Department Visit",
   "status": "draft",
