@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "ischemic-stroke",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/ischemic-stroke",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "IschemicStroke",
   "title": "Ischemic Stroke",
   "status": "draft",

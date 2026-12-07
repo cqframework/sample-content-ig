@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "white-blood-cells-count-lab-test",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/white-blood-cells-count-lab-test",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "WhiteBloodCellsCountLabTest",
   "title": "White Blood Cells Count Lab Test",
   "status": "draft",

@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "outpatient-surgery-service",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/outpatient-surgery-service",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "OutpatientSurgeryService",
   "title": "Outpatient Surgery Service",
   "status": "draft",

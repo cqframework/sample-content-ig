@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "patient-expired",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/patient-expired",
-  "version": "0.5.7-cibuild",
+  "version": "0.5.7",
   "name": "PatientExpired",
   "title": "Patient Expired",
   "status": "draft",
