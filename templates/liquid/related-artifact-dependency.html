@@ -5,7 +5,7 @@
   {%include row-header.html header='Dependency' %}
   <td class="content-container">
     {% if relatedArtifact.display.exists() %}
-    <em>Description</em>: {{relatedArtifact.display}}
+    <em>Description</em>: {{relatedArtifact.display.escape('html')}}
     {% if relatedArtifact.citation.exists() or relatedArtifact.url.exists() or relatedArtifact.document.exists() or
     relatedArtifact.resource.exists() %}
     <br />

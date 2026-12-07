@@ -15,6 +15,11 @@ include hl7.fhir.uv.cql.FHIRCommon version '2.0.0' called FHIRCommon
 
 include SupplementalDataElementsExample called SDE
 
+codesystem "LOINC": 'http://loinc.org'
+
+// A direct reference code whose display contains '<', which the narrative must escape
+code "ISUP Grade (Grade Group) 1 (Gleason score <=6)": 'LA30794-4' from "LOINC" display 'ISUP Grade (Grade Group) 1 (Gleason score <=6)'
+
 parameter "Measurement Period" Interval<DateTime>
 
 context Patient
@@ -34,7 +39,9 @@ define "Denominator":
   "Initial Population"
 
 define "Denominator Exclusions":
-  "Initial Population"
+  exists ( [FHIR.Observation] GleasonGrade
+      where GleasonGrade.value ~ "ISUP Grade (Grade Group) 1 (Gleason score <=6)"
+  )
 
 define "Numerator":
   "Initial Population"

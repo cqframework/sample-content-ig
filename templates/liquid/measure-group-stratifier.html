@@ -11,7 +11,7 @@
     {% endif %}
     {% if stratifier.code.exists() %}
       {% if stratifier.code.coding.first().display.exists() %}
-        <em>Code</em>: {{stratifier.code.coding.first().display}}
+        <em>Code</em>: {{stratifier.code.coding.first().display.escape('html')}}
       {% else %}
         <em>Code</em>: {{stratifier.code}}
       {% endif %}
