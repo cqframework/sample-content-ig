@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "medical-reason-for-not-providing-treatment",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/medical-reason-for-not-providing-treatment",
-  "version": "0.5.8",
+  "version": "0.5.9-cibuild",
   "name": "MedicalReasonForNotProvidingTreatment",
   "title": "Medical Reason For Not Providing Treatment",
   "status": "draft",

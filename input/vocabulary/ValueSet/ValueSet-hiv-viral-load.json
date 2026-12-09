@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "hiv-viral-load",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/hiv-viral-load",
-  "version": "0.5.8",
+  "version": "0.5.9-cibuild",
   "name": "HIVViralLoad",
   "title": "HIV Viral Load",
   "status": "draft",

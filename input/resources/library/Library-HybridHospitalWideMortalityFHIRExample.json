@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "HybridHospitalWideMortalityFHIRExample",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/HybridHospitalWideMortalityFHIRExample",
-  "version": "0.5.8",
+  "version": "0.5.9-cibuild",
   "name": "HybridHospitalWideMortalityFHIRExample",
   "title": "Hybrid Hospital-Wide Mortality FHIR Example",
   "status": "draft",

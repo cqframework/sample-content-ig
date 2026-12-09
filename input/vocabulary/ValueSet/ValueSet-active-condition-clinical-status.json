@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "active-condition-clinical-status",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/active-condition-clinical-status",
-  "version": "0.5.8",
+  "version": "0.5.9-cibuild",
   "name": "ActiveConditionClinicalStatus",
   "title": "Active Condition Clinical Status",
   "status": "draft",

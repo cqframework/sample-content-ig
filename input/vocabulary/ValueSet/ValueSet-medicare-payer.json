@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "medicare-payer",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/medicare-payer",
-  "version": "0.5.8",
+  "version": "0.5.9-cibuild",
   "name": "MedicarePayer",
   "title": "Medicare Payer",
   "status": "draft",

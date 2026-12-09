@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "oxygen-saturation-by-pulse-oximetry",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/oxygen-saturation-by-pulse-oximetry",
-  "version": "0.5.8",
+  "version": "0.5.9-cibuild",
   "name": "OxygenSaturationbyPulseOximetry",
   "title": "Oxygen Saturation by Pulse Oximetry",
   "status": "draft",

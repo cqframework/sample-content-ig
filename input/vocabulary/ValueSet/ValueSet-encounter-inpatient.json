@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "encounter-inpatient",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/encounter-inpatient",
-  "version": "0.5.8",
+  "version": "0.5.9-cibuild",
   "name": "EncounterInpatient",
   "title": "Encounter Inpatient",
   "status": "draft",

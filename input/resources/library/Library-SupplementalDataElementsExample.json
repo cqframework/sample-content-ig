@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "SupplementalDataElementsExample",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/SupplementalDataElementsExample",
-  "version": "0.5.8",
+  "version": "0.5.9-cibuild",
   "name": "SupplementalDataElementsExample",
   "title": "Supplemental Data Elements Example",
   "status": "draft",

@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "DependencyExample",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/DependencyExample",
-  "version": "0.5.8",
+  "version": "0.5.9-cibuild",
   "name": "DependencyExample",
   "title": "Dependency Example",
   "status": "draft",

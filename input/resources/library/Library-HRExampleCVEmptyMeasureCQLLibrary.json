@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "HRExampleCVEmptyMeasureCQLLibrary",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/HRExampleCVEmptyMeasureCQLLibrary",
-  "version": "0.5.8",
+  "version": "0.5.9-cibuild",
   "name": "HRExampleCVEmptyMeasureCQLLibrary",
   "title": "HR Example Continuous Variable Empty Measure CQL Library",
   "status": "draft",

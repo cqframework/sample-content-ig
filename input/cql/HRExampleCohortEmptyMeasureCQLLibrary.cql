@@ -6,7 +6,7 @@ For guidance on writing quality improvement logic with CQL, refer to the Using C
 (https://hl7.org/fhir/uv/cql/), and for quality measures specifically, the CMS Quality Measure
 Development IG (https://build.fhir.org/ig/cqframework/cms-qmd/).
 */
-library HRExampleCohortEmptyMeasureCQLLibrary version '0.5.8'
+library HRExampleCohortEmptyMeasureCQLLibrary version '0.5.9-cibuild'
 
 using FHIR version '4.0.1'
 

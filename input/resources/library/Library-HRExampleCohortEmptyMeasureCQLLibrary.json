@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "HRExampleCohortEmptyMeasureCQLLibrary",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/HRExampleCohortEmptyMeasureCQLLibrary",
-  "version": "0.5.8",
+  "version": "0.5.9-cibuild",
   "name": "HRExampleCohortEmptyMeasureCQLLibrary",
   "title": "HR Example Cohort Empty Measure CQL Library",
   "status": "draft",
