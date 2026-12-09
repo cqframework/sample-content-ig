@@ -1,6 +1,6 @@
 {% for dataRequirement in include.dataRequirement.distinct() %}
 <tr>
-  <th scope="row" class="row-header">{{include.header}}</th>
+  <th scope="row" class="row-header">{{include.header.escape('html')}}</th>
   <td class="content-container">
     <em>Type</em>: {{dataRequirement.type}}
     <br />

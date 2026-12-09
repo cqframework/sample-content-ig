@@ -17,7 +17,7 @@
       {% assign ddefinitionUrl = ddefinitionUrl + '-' + include.extension.extension.where(url = 'displaySequence').value.toString() %}
     {% endif %}
     {% if ddefinitionUrl.exists() %}
-      <a name="{{ddefinitionUrl}}"> </a>
+      <a name="{{ddefinitionUrl.escape('html')}}"> </a>
     {% endif %}
     <pre class="content-container highlight language-cql" style="border: none;"><code class="language-cql">{{statementExtension.value.escape('html')}}</code></pre>
   </td>

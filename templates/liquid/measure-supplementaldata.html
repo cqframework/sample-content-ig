@@ -56,7 +56,7 @@
         <br />
         {% if include.measure.library.exists() and include.measure.contained.where(id.contains('effective-data-requirements')).exists() %}
           {% assign logicDefAnchor = '#' + include.measure.library.first().replaceMatches('.*/Library/', '').lower().replace(' ', '-') + '-' + sde.criteria.expression.lower().replace(' ', '-').replace('+', '-plus') %}
-          <em>Logic Definition</em>: <a href="{{logicDefAnchor}}">{{sde.criteria.expression}}</a> 
+          <em>Logic Definition</em>: <a href="{{logicDefAnchor.escape('html')}}">{{sde.criteria.expression}}</a> 
         {% else %}
           <em>Logic Definition</em>: {{sde.criteria.expression}}
         {% endif %}

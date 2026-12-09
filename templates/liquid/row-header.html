@@ -1,13 +1,13 @@
 {% if include.colspan.exists() %}
 {% if include.link.exists() %}
-<th scope="row" colspan="{{include.colspan}}" class="row-header"><a name="{{include.link}}"> </a>{{include.header}}</th>
+<th scope="row" colspan="{{include.colspan}}" class="row-header"><a name="{{include.link.escape('html')}}"> </a>{{include.header.escape('html')}}</th>
 {% else %}
-<th scope="row" colspan="{{include.colspan}}" class="row-header">{{include.header}}</th>
+<th scope="row" colspan="{{include.colspan}}" class="row-header">{{include.header.escape('html')}}</th>
 {% endif %}
 {% else %}
 {% if include.link.exists() %}
-<th scope="row" class="row-header"><a name="{{include.link}}"> </a>{{include.header}}</th>
+<th scope="row" class="row-header"><a name="{{include.link.escape('html')}}"> </a>{{include.header.escape('html')}}</th>
 {% else %}
-<th scope="row" class="row-header">{{include.header}}</th>
+<th scope="row" class="row-header">{{include.header.escape('html')}}</th>
 {% endif %}
 {% endif %}

@@ -16,8 +16,8 @@
         <tr>
           <td>{{parameter.name}}</td>
           <td>{{parameter.use}}</td>
-          <td>{{iif(parameter.min.exists(), parameter.min.toString(), '0') + '..' + iif(parameter.max.exists(), parameter.max, '1')}}</td>
-          <td>{{parameter.type + iif(parameter.profile.exists(), '(' + parameter.profile + ')', '')}}</td>
+          <td>{{(iif(parameter.min.exists(), parameter.min.toString(), '0') + '..' + iif(parameter.max.exists(), parameter.max, '1')).escape('html')}}</td>
+          <td>{{(parameter.type + iif(parameter.profile.exists(), '(' + parameter.profile + ')', '')).escape('html')}}</td>
           <td>{{parameter.documentation}}</td>
         </tr>
       {% endfor %}
