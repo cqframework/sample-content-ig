@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "RetrieveExample",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/RetrieveExample",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "RetrieveExample",
   "title": "Retrieve Example",
   "status": "draft",

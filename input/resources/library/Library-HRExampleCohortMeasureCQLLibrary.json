@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "HRExampleCohortMeasureCQLLibrary",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/HRExampleCohortMeasureCQLLibrary",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "HRExampleCohortMeasureCQLLibrary",
   "title": "HR Example Cohort Measure CQL Library",
   "status": "draft",

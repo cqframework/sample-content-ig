@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "platelet-count-lab-test",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/platelet-count-lab-test",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "PlateletCountLabTest",
   "title": "Platelet Count Lab Test",
   "status": "draft",

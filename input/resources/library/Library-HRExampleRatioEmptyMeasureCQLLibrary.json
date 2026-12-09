@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "HRExampleRatioEmptyMeasureCQLLibrary",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/HRExampleRatioEmptyMeasureCQLLibrary",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "HRExampleRatioEmptyMeasureCQLLibrary",
   "title": "HR Example Ratio Empty Measure CQL Library",
   "status": "draft",

@@ -17,7 +17,7 @@ Quality Measure Development guidance for CQMConcepts, adapted to base FHIR: the 
 functions read the asserted date from the core condition-assertedDate extension rather than from a
 US Core accessor. Several of these functions are being promoted to FHIRCommon 3.0.0.
 */
-library CQMConceptsExample version '0.5.8-cibuild'
+library CQMConceptsExample version '0.5.8'
 
 using FHIR version '4.0.1'
 

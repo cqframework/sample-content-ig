@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "patient-refusal",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/patient-refusal",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "PatientRefusal",
   "title": "Patient Refusal",
   "status": "draft",

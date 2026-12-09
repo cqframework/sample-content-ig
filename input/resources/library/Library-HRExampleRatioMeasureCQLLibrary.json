@@ -2,7 +2,7 @@
   "resourceType": "Library",
   "id": "HRExampleRatioMeasureCQLLibrary",
   "url": "http://somewhere.org/fhir/uv/mycontentig/Library/HRExampleRatioMeasureCQLLibrary",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "HRExampleRatioMeasureCQLLibrary",
   "title": "HR Example Ratio Measure CQL Library",
   "status": "draft",

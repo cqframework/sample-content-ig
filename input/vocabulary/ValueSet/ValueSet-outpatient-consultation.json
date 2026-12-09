@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "outpatient-consultation",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/outpatient-consultation",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "OutpatientConsultation",
   "title": "Outpatient Consultation",
   "status": "draft",

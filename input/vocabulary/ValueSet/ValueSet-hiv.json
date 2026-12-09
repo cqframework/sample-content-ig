@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "hiv",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/hiv",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "HIV",
   "title": "HIV",
   "status": "draft",

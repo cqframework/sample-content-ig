@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "creatinine-lab-test",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/creatinine-lab-test",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "CreatinineLabTest",
   "title": "Creatinine Lab Test",
   "status": "draft",

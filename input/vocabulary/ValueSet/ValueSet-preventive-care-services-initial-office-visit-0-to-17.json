@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "preventive-care-services-initial-office-visit-0-to-17",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/preventive-care-services-initial-office-visit-0-to-17",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "PreventiveCareServicesInitialOfficeVisit0to17",
   "title": "Preventive Care Services, Initial Office Visit, 0 to 17",
   "status": "draft",

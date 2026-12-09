@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "face-to-face-interaction",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/face-to-face-interaction",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "FacetoFaceInteraction",
   "title": "Face-to-Face Interaction",
   "status": "draft",
