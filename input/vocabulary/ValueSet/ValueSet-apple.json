@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "apple",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/apple",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "Apple",
   "title": "Apple",
   "status": "draft",

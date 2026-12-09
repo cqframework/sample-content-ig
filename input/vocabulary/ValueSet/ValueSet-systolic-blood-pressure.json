@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "systolic-blood-pressure",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/systolic-blood-pressure",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "SystolicBloodPressure",
   "title": "Systolic Blood Pressure",
   "status": "draft",

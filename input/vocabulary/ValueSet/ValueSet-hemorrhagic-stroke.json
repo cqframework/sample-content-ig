@@ -2,7 +2,7 @@
   "resourceType": "ValueSet",
   "id": "hemorrhagic-stroke",
   "url": "http://somewhere.org/fhir/uv/mycontentig/ValueSet/hemorrhagic-stroke",
-  "version": "0.5.8-cibuild",
+  "version": "0.5.8",
   "name": "HemorrhagicStroke",
   "title": "Hemorrhagic Stroke",
   "status": "draft",

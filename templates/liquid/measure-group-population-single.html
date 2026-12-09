@@ -40,7 +40,7 @@
       {% endif %}
       <td class="content-container">
         {% if populationLinkId.exists() or include.population.id.exists() %}
-        <em>ID</em>: {{populationKey}}
+        <em>ID</em>: {{populationKey.escape('html')}}
         <br />
         {% endif %}
         {% if include.population.description.exists() %}
@@ -56,7 +56,7 @@
           {% if include.population.criteria.language.startsWith('text/cql') and include.population.criteria.expression.exists() %}
             {% if include.measure.library.exists() and include.measure.contained.where(id.contains('effective-data-requirements')).exists() %}
               {% assign popDefAnchor = '#' + include.groupKey + '-' + populationKey %}
-              <em>Criteria</em>: <a href="{{popDefAnchor}}">{{include.population.criteria.expression}}</a> 
+              <em>Criteria</em>: <a href="{{popDefAnchor.escape('html')}}">{{include.population.criteria.expression}}</a> 
             {% else %}
               <em>Criteria</em>: {{include.population.criteria.expression}}
             {% endif %}
@@ -86,7 +86,7 @@
           <br/><em>Supporting evidence</em>{% if supportingEvidence.value.name.exists() %} ({{supportingEvidence.value.name}}){% endif %}:
           {% if seLogic = 'found' %}
             {% assign seAnchor = '#' + include.groupKey + '-' + populationKey + '-' + supportingEvidence.value.name %}
-            <a href="{{seAnchor}}">{{supportingEvidence.value.expression}}</a>
+            <a href="{{seAnchor.escape('html')}}">{{supportingEvidence.value.expression}}</a>
           {% else %}
             {{supportingEvidence.value.expression}}
           {% endif %}

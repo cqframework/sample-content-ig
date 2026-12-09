@@ -12,7 +12,7 @@ Development IG (https://build.fhir.org/ig/cqframework/cms-qmd/).
 CQMElementsExample."Hospitalization Encounters"), so hospitalization() gives the interval of the whole
 hospitalization event, including any immediately prior emergency department or observation encounter.
 */
-library TJCOverallExample version '0.5.8-cibuild'
+library TJCOverallExample version '0.5.8'
 
 using FHIR version '4.0.1'
 

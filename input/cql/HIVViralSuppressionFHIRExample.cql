@@ -6,7 +6,7 @@ For guidance on writing quality improvement logic with CQL, refer to the Using C
 (https://hl7.org/fhir/uv/cql/), and for quality measures specifically, the CMS Quality Measure
 Development IG (https://build.fhir.org/ig/cqframework/cms-qmd/).
 */
-library HIVViralSuppressionFHIRExample version '0.5.8-cibuild'
+library HIVViralSuppressionFHIRExample version '0.5.8'
 
 /* Refactored from QICore to base FHIR, 2026-12-01 */
 

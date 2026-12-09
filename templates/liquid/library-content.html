@@ -14,7 +14,7 @@
       <th scope="row" class="row-header">ELM XML Content</th>
       <td>
         <pre class="content-container highlight language-cql"
-          style="border: none;"><code>{{iif(content.data.exists(), 'Encoded data', '') + ' ' + iif(content.url.exists(), 'url: ' + content.url, '')}}</code></pre>
+          style="border: none;"><code>{{(iif(content.data.exists(), 'Encoded data', '') + ' ' + iif(content.url.exists(), 'url: ' + content.url, '')).escape('html')}}</code></pre>
       </td>
     </tr>
     {% elsif content.contentType = 'application/elm+json' %}
@@ -22,15 +22,15 @@
       <th scope="row" class="row-header">ELM JSON Content</th>
       <td>
         <pre class="content-container highlight language-cql"
-          style="border: none;"><code>{{iif(content.data.exists(), 'Encoded data', '') + ' ' + iif(content.url.exists(), 'url: ' + content.url, '')}}</code></pre>
+          style="border: none;"><code>{{(iif(content.data.exists(), 'Encoded data', '') + ' ' + iif(content.url.exists(), 'url: ' + content.url, '')).escape('html')}}</code></pre>
       </td>
     </tr>
     {% else %}
     <tr>
-      <th scope="row" class="row-header">{{content.contentType + 'Content'}}</th>
+      <th scope="row" class="row-header">{{(content.contentType + 'Content').escape('html')}}</th>
       <td>
         <pre class="content-container highlight language-cql"
-          style="border: none;"><code>{{iif(content.data.exists(), 'Encoded data', '') + ' ' + iif(content.url.exists(), 'url: ' + content.url, '')}}</code></pre>
+          style="border: none;"><code>{{(iif(content.data.exists(), 'Encoded data', '') + ' ' + iif(content.url.exists(), 'url: ' + content.url, '')).escape('html')}}</code></pre>
       </td>
     </tr>
     {% endif %}
